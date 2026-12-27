@@ -1,0 +1,811 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T02:55:41Z",
+  "projectRoot": "/storage/emulated/0/Download/tv-vp",
+  "catalogRoot": "/storage/emulated/0/Download/tv-vp-catalog",
+  "summary": {
+    "lists_found": 18,
+    "total_bytes": 213431612,
+    "total_records": 734098,
+    "total_unique_urls_per_file": 734081,
+    "lists_with_sensitive_urls": 16,
+    "lists_safe_for_plaintext_publication": 2,
+    "lists_published_unchanged": 2,
+    "lists_not_published": 16,
+    "lists_requiring_encryption": 16,
+    "artifacts_skipped": 12
+  },
+  "files": [
+    {
+      "path": "adultos.m3u",
+      "name": "adultos.m3u",
+      "category": "adultos",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 2440717,
+      "sha256": "411e79463b43680acf33d0e83310560a70772916c08c8b2a897ebd8b4abebbea",
+      "line_count": 3595,
+      "record_count": 1797,
+      "unique_url_count": 1797,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 1796,
+      "safe_url_count": 1,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 361,
+        "episode": 111,
+        "movie": 1324,
+        "unknown": 1
+      },
+      "host_count": 4,
+      "top_hosts": [
+        {
+          "host": "dns.explouddev.com",
+          "records": 1696
+        },
+        {
+          "host": "dbonline.tech-cdn.top",
+          "records": 62
+        },
+        {
+          "host": "acaidopt.org",
+          "records": 38
+        },
+        {
+          "host": "45.185.11.126",
+          "records": 1
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "catalogo.txt",
+      "name": "catalogo.txt",
+      "category": "catalogo",
+      "format": "txt-kv",
+      "encoding": "utf-8",
+      "bytes": 156310,
+      "sha256": "74c5bdbb05b5d9275b711fdc114f4792e05f9f570c205cf199af9850076178ff",
+      "line_count": 4295,
+      "record_count": 1079,
+      "unique_url_count": 1078,
+      "duplicate_url_count": 1,
+      "sensitive_url_count": 437,
+      "safe_url_count": 642,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 918,
+        "series": 161
+      },
+      "host_count": 43,
+      "top_hosts": [
+        {
+          "host": "live.lixe.net",
+          "records": 462
+        },
+        {
+          "host": "offthesun.net",
+          "records": 321
+        },
+        {
+          "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+          "records": 130
+        },
+        {
+          "host": "hls.redecanaisby.cv",
+          "records": 55
+        },
+        {
+          "host": "eitvplay.appmembers.com.br",
+          "records": 27
+        },
+        {
+          "host": "grupoa.satlabscloud.com.br",
+          "records": 26
+        },
+        {
+          "host": "otte.live.fly.ww.aiv-cdn.net",
+          "records": 13
+        },
+        {
+          "host": "186.219.52.187",
+          "records": 4
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "lista_007.txt",
+      "name": "lista_007.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 26214361,
+      "sha256": "98203499df94436d7b94f1ecaae398e138d149674e2370a69fc98064f4a272e4",
+      "line_count": 191263,
+      "record_count": 95631,
+      "unique_url_count": 95631,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 95631,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 95631
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dbonline.tech-cdn.top",
+          "records": 95631
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/CanaisBR03.m3u8",
+      "name": "CanaisBR03.m3u8",
+      "category": "canais",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 7842,
+      "sha256": "7e046004b8e3d42d13eda5a897cfaa772bef58ca1483f83ee060ff806d06fa1f",
+      "line_count": 303,
+      "record_count": 76,
+      "unique_url_count": 76,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 0,
+      "safe_url_count": 76,
+      "contains_sensitive_urls": false,
+      "requires_encryption": false,
+      "published_status": "published_unchanged",
+      "published_path": "raw/original/canais/CanaisBR03.m3u8",
+      "type_counts": {
+        "channel": 76
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "45.185.11.126",
+          "records": 76
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/Infantilm3u.txt",
+      "name": "Infantilm3u.txt",
+      "category": "infantil",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 8643,
+      "sha256": "3cbc89c50b4ca609af4480a441c051939f95143201d02da668a0ffd84d0c426a",
+      "line_count": 68,
+      "record_count": 22,
+      "unique_url_count": 22,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 0,
+      "safe_url_count": 22,
+      "contains_sensitive_urls": false,
+      "requires_encryption": false,
+      "published_status": "published_unchanged",
+      "published_path": "raw/original/infantil/Infantilm3u.txt",
+      "type_counts": {
+        "channel": 22
+      },
+      "host_count": 5,
+      "top_hosts": [
+        {
+          "host": "service-stitcher.clusters.pluto.tv",
+          "records": 16
+        },
+        {
+          "host": "stmv1.srvif.com",
+          "records": 3
+        },
+        {
+          "host": "video03.logicahost.com.br",
+          "records": 1
+        },
+        {
+          "host": "alanza.iptv2022.com",
+          "records": 1
+        },
+        {
+          "host": "stream.ads.ottera.tv",
+          "records": 1
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista.txt",
+      "name": "lista.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 23102,
+      "sha256": "c8cc8e8c13821e262ca0ce3bf0494670f26c66f20ab46b05deb2a982dd0fadf9",
+      "line_count": 572,
+      "record_count": 14,
+      "unique_url_count": 13,
+      "duplicate_url_count": 1,
+      "sensitive_url_count": 5,
+      "safe_url_count": 9,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 9,
+        "episode": 5
+      },
+      "host_count": 4,
+      "top_hosts": [
+        {
+          "host": "45.185.11.126",
+          "records": 6
+        },
+        {
+          "host": "acaidopt.org",
+          "records": 5
+        },
+        {
+          "host": "200.189.113.201",
+          "records": 2
+        },
+        {
+          "host": "streaming.procergs.com.br",
+          "records": 1
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista2m3u",
+      "name": "lista2m3u",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 23288,
+      "sha256": "f76cbf5b50f748923a2b2a1ccf4cb98d7a80f01a41ecfca09fee1943fd6a8754",
+      "line_count": 259,
+      "record_count": 105,
+      "unique_url_count": 102,
+      "duplicate_url_count": 3,
+      "sensitive_url_count": 5,
+      "safe_url_count": 100,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 74,
+        "radio": 12,
+        "series": 19
+      },
+      "host_count": 68,
+      "top_hosts": [
+        {
+          "host": "video01.soultv.com.br",
+          "records": 8
+        },
+        {
+          "host": "stmv1.srvif.com",
+          "records": 7
+        },
+        {
+          "host": "stream.ads.ottera.tv",
+          "records": 6
+        },
+        {
+          "host": "stmv1.transmissaodigital.com",
+          "records": 3
+        },
+        {
+          "host": "isaocorp.cloudecast.com",
+          "records": 3
+        },
+        {
+          "host": "video01.logicahost.com.br",
+          "records": 3
+        },
+        {
+          "host": "cdn.jmvstream.com",
+          "records": 3
+        },
+        {
+          "host": "6836041ea1117.streamlock.net",
+          "records": 2
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_001.txt",
+      "name": "lista_001.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 19845399,
+      "sha256": "411e1be7570fb0d944f5bb2888d3b10f139afadeb19cf643b17bc7a4618107c4",
+      "line_count": 234535,
+      "record_count": 78178,
+      "unique_url_count": 78178,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 78178,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 78146,
+        "movie": 6,
+        "radio": 26
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "acaidopt.org",
+          "records": 78178
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_002.txt",
+      "name": "lista_002.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 26214311,
+      "sha256": "2a74f601828585032242579b6a086b97cf3a5c9072b039b223de92d23b3d74f5",
+      "line_count": 180874,
+      "record_count": 90437,
+      "unique_url_count": 90437,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 90437,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 90437
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dns.explouddev.com",
+          "records": 90437
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_003.txt",
+      "name": "lista_003.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 26214283,
+      "sha256": "1ce9fe631a0130871769143ceec4a8fa5f46ec315565b6fe004fe6927739c64f",
+      "line_count": 176252,
+      "record_count": 88126,
+      "unique_url_count": 88126,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 88126,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 88126
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dns.explouddev.com",
+          "records": 88126
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_004.txt",
+      "name": "lista_004.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 15075720,
+      "sha256": "26a37bf81edae940d797431cdf196cd0fae07e7e1510eac921e6b082991c6422",
+      "line_count": 100406,
+      "record_count": 50203,
+      "unique_url_count": 50203,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 50203,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 50194,
+        "radio": 9
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dns.explouddev.com",
+          "records": 50203
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_005.txt",
+      "name": "lista_005.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 26214294,
+      "sha256": "4f2e9835f3f47c75393073c2fc7826538f80c826f56f50682fe35906d8977998",
+      "line_count": 165633,
+      "record_count": 82816,
+      "unique_url_count": 82816,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 82816,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 2529,
+        "episode": 58009,
+        "movie": 22094,
+        "radio": 4,
+        "series": 178,
+        "unknown": 2
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dns.explouddev.com",
+          "records": 82816
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_006.txt",
+      "name": "lista_006.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 26308460,
+      "sha256": "26a015511aa34223f024033bec2e8c8697e184697aebef9d28f3808bfba010bf",
+      "line_count": 282544,
+      "record_count": 94181,
+      "unique_url_count": 94181,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 94181,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 63978,
+        "movie": 30200,
+        "radio": 3
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dbonline.tech-cdn.top",
+          "records": 94181
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_008.txt",
+      "name": "lista_008.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 26214341,
+      "sha256": "8f186bb1dfce6728cd3e518ed34da24e6ae0f5fc8988ddc42316acbce5b4f6cc",
+      "line_count": 186394,
+      "record_count": 93197,
+      "unique_url_count": 93197,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 93197,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 93187,
+        "radio": 9,
+        "series": 1
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dbonline.tech-cdn.top",
+          "records": 93197
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/lista_009.txt",
+      "name": "lista_009.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 9867003,
+      "sha256": "6c6366cfa6826f7c2777557730c154705b3071bbcd9364283f3a5c3ad969c83a",
+      "line_count": 66689,
+      "record_count": 33345,
+      "unique_url_count": 33345,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 33345,
+      "safe_url_count": 0,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "episode": 33344,
+        "series": 1
+      },
+      "host_count": 1,
+      "top_hosts": [
+        {
+          "host": "dbonline.tech-cdn.top",
+          "records": 33345
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/listam3u.txt",
+      "name": "listam3u.txt",
+      "category": "lista",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 101360,
+      "sha256": "33f1959598c58c245d79a6bb0c758e93fa9dd9b55d623391579e6d1bcbe1f654",
+      "line_count": 899,
+      "record_count": 410,
+      "unique_url_count": 407,
+      "duplicate_url_count": 3,
+      "sensitive_url_count": 5,
+      "safe_url_count": 405,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 75,
+        "movie": 1,
+        "radio": 12,
+        "series": 19,
+        "unknown": 303
+      },
+      "host_count": 71,
+      "top_hosts": [
+        {
+          "host": "raw.githubusercontent.com",
+          "records": 303
+        },
+        {
+          "host": "video01.soultv.com.br",
+          "records": 8
+        },
+        {
+          "host": "stmv1.srvif.com",
+          "records": 7
+        },
+        {
+          "host": "stream.ads.ottera.tv",
+          "records": 6
+        },
+        {
+          "host": "stmv1.transmissaodigital.com",
+          "records": 3
+        },
+        {
+          "host": "isaocorp.cloudecast.com",
+          "records": 3
+        },
+        {
+          "host": "video01.logicahost.com.br",
+          "records": 3
+        },
+        {
+          "host": "cdn.jmvstream.com",
+          "records": 3
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "public/tv/sobdemanda",
+      "name": "sobdemanda",
+      "category": "sobdemanda",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 77258,
+      "sha256": "3ba2a2f6b299d185e3bd7050c8a61db3bc273eef27d17e7b7ee4701652167550",
+      "line_count": 593,
+      "record_count": 286,
+      "unique_url_count": 286,
+      "duplicate_url_count": 0,
+      "sensitive_url_count": 5,
+      "safe_url_count": 281,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 5,
+        "unknown": 281
+      },
+      "host_count": 3,
+      "top_hosts": [
+        {
+          "host": "raw.githubusercontent.com",
+          "records": 280
+        },
+        {
+          "host": "manifest.googlevideo.com",
+          "records": 5
+        },
+        {
+          "host": "github.com",
+          "records": 1
+        }
+      ],
+      "parse_errors": 0
+    },
+    {
+      "path": "scripts/offline/offline.txt",
+      "name": "offline.txt",
+      "category": "offline",
+      "format": "m3u",
+      "encoding": "utf-8",
+      "bytes": 8424920,
+      "sha256": "0f633ba85f43dfcc723adc9c49fb65786f677aa98f3ca817caa85de2472c05c2",
+      "line_count": 147014,
+      "record_count": 24195,
+      "unique_url_count": 24186,
+      "duplicate_url_count": 9,
+      "sensitive_url_count": 24060,
+      "safe_url_count": 135,
+      "contains_sensitive_urls": true,
+      "requires_encryption": true,
+      "published_status": "not_published",
+      "published_path": null,
+      "type_counts": {
+        "channel": 122,
+        "episode": 155,
+        "movie": 22808,
+        "radio": 150,
+        "unknown": 960
+      },
+      "host_count": 76,
+      "top_hosts": [
+        {
+          "host": "acaidopt.org",
+          "records": 24053
+        },
+        {
+          "host": "31.43.191.125",
+          "records": 10
+        },
+        {
+          "host": "45.185.11.126",
+          "records": 8
+        },
+        {
+          "host": "slrp.sambavideos.sambatech.com",
+          "records": 7
+        },
+        {
+          "host": "206.212.244.63",
+          "records": 6
+        },
+        {
+          "host": "srv6.zoeweb.tv",
+          "records": 4
+        },
+        {
+          "host": "api.new.livestream.com",
+          "records": 4
+        },
+        {
+          "host": "srv-vvtv.sisdera.com.br",
+          "records": 4
+        }
+      ],
+      "parse_errors": 0
+    }
+  ],
+  "artifactsSkipped": [
+    {
+      "path": "drizzle/migrations/meta/0000_snapshot.json",
+      "bytes": 336,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "drizzle/migrations/meta/0001_snapshot.json",
+      "bytes": 336,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "drizzle/migrations/meta/_journal.json",
+      "bytes": 373,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "public/robots.txt",
+      "bytes": 160,
+      "reason": "sem estrutura reconhecida de lista"
+    },
+    {
+      "path": "public/tv/catalog-extra.json",
+      "bytes": 2,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "public/tv/catalog.idx",
+      "bytes": 3666060,
+      "reason": "sem estrutura reconhecida de lista"
+    },
+    {
+      "path": "public/tv/hls.LICENSE.txt",
+      "bytes": 1338,
+      "reason": "sem estrutura reconhecida de lista"
+    },
+    {
+      "path": "public/tv/stream-report.json",
+      "bytes": 1404,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "scripts/offline/report.json",
+      "bytes": 1404,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "scripts/offline/state.json",
+      "bytes": 10159217,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "tools/content-validator/config.example.json",
+      "bytes": 1501,
+      "reason": "JSON não é lista de conteúdo"
+    },
+    {
+      "path": "tools/content-validator/requirements.txt",
+      "bytes": 224,
+      "reason": "sem estrutura reconhecida de lista"
+    }
+  ]
+}

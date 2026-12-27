@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T03:40:18Z",
+  "packageVersion": "1.0.0",
+  "format": "tv-vp-content-validator-package-v1",
+  "repository": {
+    "owner": "luanasilava3445-ux",
+    "name": "tv-vp-catalog",
+    "branch": "main",
+    "visibility": "private",
+    "targetDirectory": "content-validator"
+  },
+  "encryption": {
+    "tool": "age",
+    "version": "(devel)",
+    "algorithm": "age v1 autenticado (stream; perfil padrão do age/age-keygen instalado)",
+    "recipient": "age1pq12qwynjlr2wuy28gtg4p05s4p9l4xydwsqxzjcak0rt88gnys9uf4we9c8rclgvhscszskk3wres59lgz8mnzcx9j4ztqxp7gd5cy7udv3pv9krdz54t6vagemanzxs0ph0f3etjhx0yd7s2a5fwqezrj0vec5z5cue0vy8p7t0yeqv8cnulzcxhgsk4sjatqp3kqhtlvnns4vlvxxjy0ryuwgh64320s4ze9ccvvtylrwdjx0zvcl43qyq5tcevvrfumjpz966mm3xcxrw3rt3wxk4j6qdqk8vp2xmcg253n9rr6csak03ce2m6j6tyhdxc8suknxv8wqfw224q3prv9rwm3kds432ue3g9k9hmuk72mzr2eqndruunmvqky5236c9mnfxtnw7jrtpfkdck87q9jzfncwut2yxrdj2wt9xu7y8mm3tuph7hy4xdvtqaevsfw2k72wgtj3jnyqhuyskzgf5t6n3zyp5jc2h8w3pv7u7p3akunykx8qhlu0c5kjjjqwfv7djekueppqx3496urw7e9p9qjugnkuc9z896pq0ecgdn3r26l9ve50hgv494vfgtmhnpu0w63sv2x50gkn4djk760pvt2xkzfcsjgdgd3yyjy3g35hpk37cllunyvdettr8hg24uddvnyyej9ux6ywyzp7rxuj2789nptke89q46nhz3ef7hg3vrw5rudwu73q5jt8t9m83wrn0gwvm5ukk6lcxcqk7u5qsdtcdf5dtzxwuj2swsp5c6vm3punnlw2hgs6el3kd7pjk240hakcdcfn86wf9w9k2s627mjyn9vtzget8xxd9y3e59nj0c6zj2zv83zrgj9wdl5s242f6yrvh6eel4vwslxz7wy47zmal726wsc00ttxe5fpzhrxnypzswtljh8c07wvaykzm9qsq2u0pctdkl3ffjtjwdsv6ng5sgwqh64cu2prt5mfp43e9gz03s3ekn6ay8h857kjhe9xkw5942x0qt4vjwk5s3wn89cmf536kqc732t5mutfzmktn5s5as5q5t6zpanl6qyh2qvq2k6dp6jnxpk826xza4frhpuk4euyqpvtxqu30cp7qfxq67vzw8gd30l933l7ys5k0p2rdxhgsg2sygflwmw4a6unh4ndehx2jr9hdjejdpaz3wzr9zz4xtgwn7yr0qeajg9dqqrrjke8cjmsmkprj50rfp866r6cc2veselg69rryhn0y27j629aylq9ujtshz7wxsutspcjq5tnx4xektpkm8hp37725th902slw28vt6zj2dkd36ygxa7qqwgzwzgwsnpc08tsckxa5avs8auqyeg2tyvstuxcy4d5fcuxpnx7ctzjlxhkw2nzure3gzdltnkm5je20tly3hgrpxeesgesvnp7avm4lgc8gu36umsg530dges7xggqj8h384ywx4uxcn9j0ttktt942w9ckkqqw3x5x5lzvkzu05s9vv39ts4jemwzkafvek8w43e8085t06sljcum0ywnl5rz2hryczrqxvxp3cj9aa2xev2pjxmwsumnwj50y733xdmkfx28kspym7g5cmwpzssvs4x3rxrhahr05nz38x5vajay79654gps0z28emgqclhmfp6r4kxq0yr99s4pmrw09vmhqprq4dvx95mjm4gfgns9tr5lj5r3pu7z5gt2k743gw0tj2fdvxhrxjtzn5q4yjhva9p9vhks97fcwpwhpkpc9rqjyxzwce3898jd7pjdmfzpqxnvkapptccysql8kntj3fxtr6v8jkw0nyhnzk7vwufhj633cjt40d528pdfyeudpxq4r8uw03qpht6kjvvp6vx23mftwwzuyychuz9jnzaz9tlfcmwvlz4yu9vwuxjal0szcg27gmy5l39v3cdp72mc7qzupwsdyh68uvlhgqj",
+    "privateKeyLocation": "dispositivo do proprietário, fora do repositório",
+    "privateKeyInsideRepository": false
+  },
+  "catalogs": {
+    "indexPath": "indexes/content-index.json",
+    "summary": {
+      "lists": 18,
+      "sourceRecords": 734098,
+      "catalogRecords": 721691,
+      "duplicatesOmitted": 12407,
+      "safeUrlsIncluded": 1579,
+      "sensitiveUrlsWithheld": 720112,
+      "types": {
+        "channel": 4188,
+        "episode": 642473,
+        "movie": 72998,
+        "radio": 225,
+        "series": 260,
+        "unknown": 1547
+      },
+      "publishedChannelsPreserved": 98
+    },
+    "sourceCount": 18
+  },
+  "originals": {
+    "encryptedCount": 16,
+    "encrypted": [
+      {
+        "sourceFile": "adultos.m3u",
+        "sourceBytes": 2440717,
+        "sourceSha256": "411e79463b43680acf33d0e83310560a70772916c08c8b2a897ebd8b4abebbea",
+        "encryptedPath": "encrypted/adultos.m3u.age",
+        "encryptedBytes": 2442968,
+        "encryptedSha256": "a37c3a0463bb3fdde8cc529d2e53c107d80938d9579a8c3d48dc58a3de37830c",
+        "decryptedSha256": "411e79463b43680acf33d0e83310560a70772916c08c8b2a897ebd8b4abebbea",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "catalogo.txt",
+        "sourceBytes": 156310,
+        "sourceSha256": "74c5bdbb05b5d9275b711fdc114f4792e05f9f570c205cf199af9850076178ff",
+        "encryptedPath": "encrypted/catalogo.txt.age",
+        "encryptedBytes": 158001,
+        "encryptedSha256": "121f2019a709090bffa4af6ddee044c3878def5e1d5820d4be97252b8031c2f3",
+        "decryptedSha256": "74c5bdbb05b5d9275b711fdc114f4792e05f9f570c205cf199af9850076178ff",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "lista_007.txt",
+        "sourceBytes": 26214361,
+        "sourceSha256": "98203499df94436d7b94f1ecaae398e138d149674e2370a69fc98064f4a272e4",
+        "encryptedPath": "encrypted/lista_007.txt.age",
+        "encryptedBytes": 26222404,
+        "encryptedSha256": "5bc5636d1d7c18306bbac24ca3cdf453591bd65787144d7fe78da83af1b9918b",
+        "decryptedSha256": "98203499df94436d7b94f1ecaae398e138d149674e2370a69fc98064f4a272e4",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista.txt",
+        "sourceBytes": 23102,
+        "sourceSha256": "c8cc8e8c13821e262ca0ce3bf0494670f26c66f20ab46b05deb2a982dd0fadf9",
+        "encryptedPath": "encrypted/public__tv__lista.txt.age",
+        "encryptedBytes": 24761,
+        "encryptedSha256": "21a090cfe752ae7ddd608af13540f5b0fc05c22cf874f8a5106076deff2dc34c",
+        "decryptedSha256": "c8cc8e8c13821e262ca0ce3bf0494670f26c66f20ab46b05deb2a982dd0fadf9",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista2m3u",
+        "sourceBytes": 23288,
+        "sourceSha256": "f76cbf5b50f748923a2b2a1ccf4cb98d7a80f01a41ecfca09fee1943fd6a8754",
+        "encryptedPath": "encrypted/public__tv__lista2m3u.age",
+        "encryptedBytes": 24947,
+        "encryptedSha256": "b13f950ff0efc43c77bf4c18420d9f0c069f03116ee523ced98875ce2360ad47",
+        "decryptedSha256": "f76cbf5b50f748923a2b2a1ccf4cb98d7a80f01a41ecfca09fee1943fd6a8754",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_001.txt",
+        "sourceBytes": 19845399,
+        "sourceSha256": "411e1be7570fb0d944f5bb2888d3b10f139afadeb19cf643b17bc7a4618107c4",
+        "encryptedPath": "encrypted/public__tv__lista_001.txt.age",
+        "encryptedBytes": 19851890,
+        "encryptedSha256": "3250f3280d78ef2b78898d99c1850688761c11991947661efdee13112ac579fc",
+        "decryptedSha256": "411e1be7570fb0d944f5bb2888d3b10f139afadeb19cf643b17bc7a4618107c4",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_002.txt",
+        "sourceBytes": 26214311,
+        "sourceSha256": "2a74f601828585032242579b6a086b97cf3a5c9072b039b223de92d23b3d74f5",
+        "encryptedPath": "encrypted/public__tv__lista_002.txt.age",
+        "encryptedBytes": 26222354,
+        "encryptedSha256": "b1f3112007307fc9988660ea982cbf552fe4c47e356984f99b82a86837a39647",
+        "decryptedSha256": "2a74f601828585032242579b6a086b97cf3a5c9072b039b223de92d23b3d74f5",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_003.txt",
+        "sourceBytes": 26214283,
+        "sourceSha256": "1ce9fe631a0130871769143ceec4a8fa5f46ec315565b6fe004fe6927739c64f",
+        "encryptedPath": "encrypted/public__tv__lista_003.txt.age",
+        "encryptedBytes": 26222326,
+        "encryptedSha256": "60e308debb3be33bd59f682c9a0c2b60f2e455477b3676f3b6a380a5d9664e34",
+        "decryptedSha256": "1ce9fe631a0130871769143ceec4a8fa5f46ec315565b6fe004fe6927739c64f",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_004.txt",
+        "sourceBytes": 15075720,
+        "sourceSha256": "26a37bf81edae940d797431cdf196cd0fae07e7e1510eac921e6b082991c6422",
+        "encryptedPath": "encrypted/public__tv__lista_004.txt.age",
+        "encryptedBytes": 15081059,
+        "encryptedSha256": "889f5ebf71d8821960148d3d13f31ce910c56d8b297a4092f83466c62f8b2bac",
+        "decryptedSha256": "26a37bf81edae940d797431cdf196cd0fae07e7e1510eac921e6b082991c6422",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_005.txt",
+        "sourceBytes": 26214294,
+        "sourceSha256": "4f2e9835f3f47c75393073c2fc7826538f80c826f56f50682fe35906d8977998",
+        "encryptedPath": "encrypted/public__tv__lista_005.txt.age",
+        "encryptedBytes": 26222337,
+        "encryptedSha256": "926896f6f209c45013cb10f7e1abdff5fa1789031a7312cea0af7ac832150ab6",
+        "decryptedSha256": "4f2e9835f3f47c75393073c2fc7826538f80c826f56f50682fe35906d8977998",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_006.txt",
+        "sourceBytes": 26308460,
+        "sourceSha256": "26a015511aa34223f024033bec2e8c8697e184697aebef9d28f3808bfba010bf",
+        "encryptedPath": "encrypted/public__tv__lista_006.txt.age",
+        "encryptedBytes": 26316535,
+        "encryptedSha256": "a56ea9c95b46e9f3f9dea8732ad8785a4d03439938f2acbaf6311b95f4cf38f2",
+        "decryptedSha256": "26a015511aa34223f024033bec2e8c8697e184697aebef9d28f3808bfba010bf",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_008.txt",
+        "sourceBytes": 26214341,
+        "sourceSha256": "8f186bb1dfce6728cd3e518ed34da24e6ae0f5fc8988ddc42316acbce5b4f6cc",
+        "encryptedPath": "encrypted/public__tv__lista_008.txt.age",
+        "encryptedBytes": 26222384,
+        "encryptedSha256": "b086ca07dba98053658a6c0162f2a4386277b98168c4eddffde4ddf42527466c",
+        "decryptedSha256": "8f186bb1dfce6728cd3e518ed34da24e6ae0f5fc8988ddc42316acbce5b4f6cc",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/lista_009.txt",
+        "sourceBytes": 9867003,
+        "sourceSha256": "6c6366cfa6826f7c2777557730c154705b3071bbcd9364283f3a5c3ad969c83a",
+        "encryptedPath": "encrypted/public__tv__lista_009.txt.age",
+        "encryptedBytes": 9871062,
+        "encryptedSha256": "2a64adf5dcd8d53ad00ea1eec6fafd7086ab8b0772a3de877ca2100a275801c0",
+        "decryptedSha256": "6c6366cfa6826f7c2777557730c154705b3071bbcd9364283f3a5c3ad969c83a",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/listam3u.txt",
+        "sourceBytes": 101360,
+        "sourceSha256": "33f1959598c58c245d79a6bb0c758e93fa9dd9b55d623391579e6d1bcbe1f654",
+        "encryptedPath": "encrypted/public__tv__listam3u.txt.age",
+        "encryptedBytes": 103035,
+        "encryptedSha256": "14d553746c18fe31b0611fea5eb18139ed93f369fb6fbaf96bfc1b9601228527",
+        "decryptedSha256": "33f1959598c58c245d79a6bb0c758e93fa9dd9b55d623391579e6d1bcbe1f654",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "public/tv/sobdemanda",
+        "sourceBytes": 77258,
+        "sourceSha256": "3ba2a2f6b299d185e3bd7050c8a61db3bc273eef27d17e7b7ee4701652167550",
+        "encryptedPath": "encrypted/public__tv__sobdemanda.age",
+        "encryptedBytes": 78933,
+        "encryptedSha256": "9dd33730123c3acac41375e84545f6d1d9cde066d6fee8e4159cc68979c0efd6",
+        "decryptedSha256": "3ba2a2f6b299d185e3bd7050c8a61db3bc273eef27d17e7b7ee4701652167550",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      },
+      {
+        "sourceFile": "scripts/offline/offline.txt",
+        "sourceBytes": 8424920,
+        "sourceSha256": "0f633ba85f43dfcc723adc9c49fb65786f677aa98f3ca817caa85de2472c05c2",
+        "encryptedPath": "encrypted/scripts__offline__offline.txt.age",
+        "encryptedBytes": 8428627,
+        "encryptedSha256": "e0b49c3704465802be7536403f1e4475b12bf988f4b3d4a8dbe62e8ad7dbe515",
+        "decryptedSha256": "0f633ba85f43dfcc723adc9c49fb65786f677aa98f3ca817caa85de2472c05c2",
+        "decryptedVerified": true,
+        "encryption": "age-v1-X25519-authenticated"
+      }
+    ],
+    "publishedUnchangedCount": 2,
+    "publishedUnchanged": [
+      {
+        "sourceFile": "public/tv/CanaisBR03.m3u8",
+        "sourceBytes": 7842,
+        "sourceSha256": "7e046004b8e3d42d13eda5a897cfaa772bef58ca1483f83ee060ff806d06fa1f",
+        "publishedPath": "raw/original/canais/CanaisBR03.m3u8",
+        "alreadyPublishedUnchanged": true,
+        "encryptedCopyInPackage": false
+      },
+      {
+        "sourceFile": "public/tv/Infantilm3u.txt",
+        "sourceBytes": 8643,
+        "sourceSha256": "3cbc89c50b4ca609af4480a441c051939f95143201d02da668a0ffd84d0c426a",
+        "publishedPath": "raw/original/infantil/Infantilm3u.txt",
+        "alreadyPublishedUnchanged": true,
+        "encryptedCopyInPackage": false
+      }
+    ],
+    "totalEncryptedBytes": 213493623
+  },
+  "reportsIncluded": [
+    "reports/content-inventory.json",
+    "reports/content-statistics.json",
+    "reports/content-validation.json",
+    "reports/content-validation.csv",
+    "reports/content-duplicates.json",
+    "reports/content-errors.json",
+    "reports/content-github-comparison.json",
+    "reports/content-summary.md",
+    "indexes/catalog-by-type.json",
+    "indexes/content-index.json"
+  ],
+  "integrity": {
+    "checksumsPath": "manifests/checksums.json",
+    "checksumsScope": "Todos os arquivos de package/, exceto manifests/checksums.json"
+  },
+  "security": {
+    "rawCredentialsInPlaintextPackage": false,
+    "catalogsContainOnlySafeUrls": true,
+    "privateKeyIncluded": false,
+    "existingPublishedChannelsPreserved": 98
+  }
+}

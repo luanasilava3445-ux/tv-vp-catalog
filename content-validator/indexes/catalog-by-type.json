@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T03:40:09Z",
+  "note": "Contagens agregadas por tipo; nenhuma URL é registrada neste índice.",
+  "types": {
+    "channel": 4188,
+    "episode": 642473,
+    "movie": 72998,
+    "radio": 225,
+    "series": 260,
+    "unknown": 1547
+  },
+  "sourcesByType": {
+    "channel": [
+      "adultos.m3u",
+      "catalogo.txt",
+      "public/tv/CanaisBR03.m3u8",
+      "public/tv/Infantilm3u.txt",
+      "public/tv/lista.txt",
+      "public/tv/lista2m3u",
+      "public/tv/lista_005.txt",
+      "public/tv/listam3u.txt",
+      "public/tv/sobdemanda",
+      "scripts/offline/offline.txt"
+    ],
+    "episode": [
+      "adultos.m3u",
+      "lista_007.txt",
+      "public/tv/lista.txt",
+      "public/tv/lista_001.txt",
+      "public/tv/lista_002.txt",
+      "public/tv/lista_003.txt",
+      "public/tv/lista_004.txt",
+      "public/tv/lista_005.txt",
+      "public/tv/lista_006.txt",
+      "public/tv/lista_008.txt",
+      "public/tv/lista_009.txt",
+      "scripts/offline/offline.txt"
+    ],
+    "movie": [
+      "adultos.m3u",
+      "public/tv/lista_001.txt",
+      "public/tv/lista_005.txt",
+      "public/tv/lista_006.txt",
+      "public/tv/listam3u.txt",
+      "scripts/offline/offline.txt"
+    ],
+    "radio": [
+      "public/tv/lista2m3u",
+      "public/tv/lista_001.txt",
+      "public/tv/lista_004.txt",
+      "public/tv/lista_005.txt",
+      "public/tv/lista_006.txt",
+      "public/tv/lista_008.txt",
+      "public/tv/listam3u.txt",
+      "scripts/offline/offline.txt"
+    ],
+    "series": [
+      "catalogo.txt",
+      "public/tv/lista2m3u",
+      "public/tv/lista_005.txt",
+      "public/tv/lista_008.txt",
+      "public/tv/lista_009.txt",
+      "public/tv/listam3u.txt"
+    ],
+    "unknown": [
+      "adultos.m3u",
+      "public/tv/lista_005.txt",
+      "public/tv/listam3u.txt",
+      "public/tv/sobdemanda",
+      "scripts/offline/offline.txt"
+    ]
+  }
+}

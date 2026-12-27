@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T02:13:21Z",
+  "generatedAt": "2026-12-27T03:42:31Z",
   "catalogVersion": "1.0.0",
   "sourceProject": "tv-vp",
   "sourceHeadAtAudit": "0a69056",
@@ -54,5 +54,14 @@
     "catalogRecords": 98,
     "duplicateIds": 0,
     "duplicateUrls": 0
+  },
+  "contentValidator": {
+    "packageVersion": "1.0.0",
+    "encryptedLists": 16,
+    "alreadyPublishedUnchanged": 2,
+    "catalogs": 18,
+    "catalogRecords": 721691,
+    "plaintextCredentialsPublished": false,
+    "existingChannelsPreserved": 98
   }
 }

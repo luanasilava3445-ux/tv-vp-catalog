@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T02:13:21Z",
+  "generatedAt": "2026-12-27T03:42:31Z",
   "name": "tv-vp-catalog",
   "description": "Catálogos, listas e índices independentes do TV-VP",
-  "catalogVersion": "1.0.0",
+  "catalogVersion": "1.1.0",
   "branch": "main",
   "repository": {
     "owner": "luanasilava3445-ux",
@@ -42,5 +42,13 @@
     "filesManifest": "manifests/files.json",
     "filesManifestScope": "Todos os arquivos versionados, exceto manifests/files.json e manifests/checksums.json"
   },
-  "status": "partial"
+  "status": "partial",
+  "contentValidator": {
+    "path": "content-validator/README.md",
+    "packageManifest": "content-validator/manifests/package-manifest.json",
+    "checksums": "content-validator/manifests/checksums.json",
+    "encryptedLists": 16,
+    "catalogs": 18,
+    "privateRepository": true
+  }
 }

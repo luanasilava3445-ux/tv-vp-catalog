@@ -1,0 +1,4282 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T03:22:16Z",
+  "scope": "Erros de parse e validação; nunca inclui URL completa, credenciais ou tokens.",
+  "parseErrors": [
+    {
+      "path": "public/tv/lista_008.txt",
+      "scope": "parse",
+      "error": "missing_title",
+      "detail": "1 registro(s) sem título",
+      "count": 1
+    },
+    {
+      "path": "public/tv/lista_009.txt",
+      "scope": "parse",
+      "error": "missing_title",
+      "detail": "1 registro(s) sem título",
+      "count": 1
+    }
+  ],
+  "validationErrors": [
+    {
+      "url_sha256": "8c8dac95aa0a16cdc1d9219faf6edef368449abe8bc11404601ca000013efe9d",
+      "host": "",
+      "status": "UNKNOWN",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:13:49Z",
+      "detail": "URL inválida ou sem host HTTP(S)",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "0b33a79e10b45db94cd2870a26ceee780ed98e0d5206e41af82e25f5af6cf7d2",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:13:49Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "0d9bf606a5cc2a4e0fa138265c354a104744dca80992175ecdd0adf5c46182aa",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:13:49Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "19d231cd329907c2c2f497a8876ce580bfed228921b701e7f457cc785550b9b6",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:13:49Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "1ade0799cd7fb35e48501e313ac5f35761044032585e4b09856789a9a01879a7",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "1e0cc3f1eda231f1f6abcc435dabf3268f19ecde05e05fc770d147b0242cd8ab",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "275bd6f7e41524130912841ffee125fa36f7c88e4e0e8b535b20b403941ade62",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "29fddf0ef74a403c4bc80c4fe15f53a8c1a42bf4a6ad70f2d889ab6edceeb744",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "2a2675546bd77acb42247dbcc64a74bc318b89d6327b2a61568595da5cbade61",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "33aec350b5ffa951201f03486a76c845c44f6a9665ecca13a96ecf37c1d06858",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "374aade4562a26142b3eb9213b27c0af8447f62babf8e1a35fef4d7d398ec9e6",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "4799b804d2a81e01219b07e6edf6ba3a6266af07c0dbc51cce46bf944fec34ec",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "4b64297076737f250d9f2f93d3c558178b3c5a41923523bcc8392981f5c9a549",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "50676e98ea027cc14fe550e93c5a030896ce8082954442764a6ad7541839bc0d",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "55c0577621e9e0782ed9a338ce4b4b71ef5308facd339cf650f19a958725addf",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "5ce5482f4f0fb978287deb1b3c34158d2cf2bba0d7c12ff0c4d156cdbb198fe9",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "6171b39253f10a812169c3bd695d3484f1b5a3bd097bebc2e811e3fd6f7920f2",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "6667bedf778bafaaaa05ad4fa98a9569357a8fc4772b9770817f28644a90ff17",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "69d2911046a79d2584437324cc63ce5094c15832a66dbbcec65714942e916393",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "6c858a17de65e91f25978e550bd70a24a3ff37c946870dd1362d7be8de406232",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "739368796b5834be922ccecccf8e9b17c8c32030d59e894abce814e84fa7d000",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "7641eecca844406b54a35bb69167ac4bfd492eb855c5b6c7339bd2b0b47f49a1",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "828c25d55e642e046ae6d1ceed6f4e6837cfcd69fe4d368711d2fbd81ec5b570",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "87e8bf111353463d330957824f1e244b9d5f91bd78e0fe02b5e5a08e2ecbc091",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "8b2f30fd9dd9338af66c0484c92310543bf275d95185487775827fc5f1aafce7",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "ae392b265900201b8bed73ccd1274577cfc852e81bc2eaf55cf6f643f93d8b9d",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "be65c6f99e198391874b344b281f1e55c7ca0582d8e6288731697785e7afbe4d",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "c015a998d29ba69cc16f82ec92b657a37c8d7c449a0e5338c1131cf19d1f2f19",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "c0267b22eab75e4a421836b4e7853473f3c0d57821cfaf13dc3c9302910d0f60",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "d78910051c7641bef0e2a084a3b1766d06f2515b1d655bdec37ffd45dc2254c2",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "df7e0632fef6f41a0d7cc18ddf2315c01cccd32070556250ad0ef8bec799a981",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "f5275d7ca95372090e87c6145fb2e702526e5a7063df4130bff98cef94684c9b",
+      "host": "0269b988d2514a6a91b1fd8013785bef.sv-nl-07-cloudfront-net.lat",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "2c6ae3e702208d1ca1433bdba6629e64cea09284954111f9a27756c1015b95f1",
+      "host": "104.156.60.74",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "6e3e0bedb1ee335a9b2c2107c63e84e046d0bbd23dfae26e950e5264a6e4f055",
+      "host": "104.156.60.74",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "7cd4e3fa2cd867851318719d0793ae6e26874ff42d150d4db8fc8600d9cfbc48",
+      "host": "108.168.175.138",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:01Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "7954518f935fbfd2e1627118b57d37dbc1556e82b86522e032cb3f9609243335",
+      "host": "172.93.110.130",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:06Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "db933a31a70382ec02f4bbbfd875d4ff4f74d3b47596ec15c23076f1cadcbe5f",
+      "host": "172.93.110.130",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:06Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "451e38278c132c833f04023983791a666e49632acad788e45b3938a6ed0a4b1c",
+      "host": "173.236.10.10",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:06Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "99a18a65ff899ecf3c611d5d1ea6fcf4b7c5b78542f6cbbcf33fdd7b85178f92",
+      "host": "173.236.10.10",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:11Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "c1ce5818333b1a61d71149ec981681de0bc599e58fbc94fdf07180d8c0d25f0d",
+      "host": "177.73.84.49",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:11Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b6bb3c758122bf802c87ad26590251181fc009e8f1afe69617b271a3f10377d1",
+      "host": "177.74.1.38",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:11Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "ba1d324625899b850df83cbb136db7b2018d5cb73ac618047e456e116c61ad8d",
+      "host": "179.107.83.10",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:16Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "25558a36ef11b28ed65635ba2537970fb4fbfe1595c8f59ab6f32da9255a37c0",
+      "host": "192.99.101.129",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:17Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "29fc7400f617006143069518f904955a68c970b232e8171b73e9e73932691d55",
+      "host": "192.99.46.182",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:17Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "d315fe2c09cb6d857dc8cb285fc64b9e28ab7fc1fedd8cd202bedbbdc0c613c6",
+      "host": "198.20.107.218",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:21Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "49bc748207f90c874b9d476ddd87c58712fe170d306dbb844429fe74aed095b3",
+      "host": "206.212.244.63",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "5cd62754971590557e0a32781f3842678b26ab2686fe209e0b35c3845ae49dee",
+      "host": "206.212.244.63",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "e022e069729785a2498bbe15641729f9ea3f24ad457df404c59207e35479b57b",
+      "host": "206.212.244.63",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "e3d30053c4361c7f139e7c2b20db4b059d041f8a61c0a4028af8b724493cf35e",
+      "host": "206.212.244.63",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:32Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "e9b60ef1a3aa058f32260aa3edbefbbbae8aec98d5c564be592cfb7d8db6f3cf",
+      "host": "206.212.244.63",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:32Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "f9c96ac22eae825b6109d296ce8d940635088bce216521c58470a920ec957a4c",
+      "host": "206.212.244.63",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:37Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "327fb0a37d9123919a99aa539f74fb30d3670b464ae6b76990f5207e89f52649",
+      "host": "24273.live.streamtheworld.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:14:37Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "aa36b368004cd13fcffdab2148506938f9259498eaf0569ddfb94ce8de45d60c",
+      "host": "31.43.191.125",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:37Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "ee6ba5a2f8a81ccd28323d74e7a6732b66a9664eac7409e1d83d8e09aa0a110a",
+      "host": "31.43.191.125",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "2d4d1a2651c9d87b20cc9cf19653001c5e3c325327c026b5bc4f0e0ab65db108",
+      "host": "38.96.175.108",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "da531ea6664f99433968612a15186d8399c366fc46d4509d230fb12e86dd27da",
+      "host": "38.96.175.108",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "07d7e0e01818eae5b8563656407aeec65c18b8ccdcdc5e492753c7d03d6789e1",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:00:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "0ada67a48db2e461df1b47c34a03fe28d41fb6377f0a8c405f55fa146d740e23",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:00:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "1077138c5da72ed579773f6fba841f553238329a870091ac6a12ca8ea77406e9",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:00:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "167e43352854b41bbb6acd9870195135a57a4c094d1285bae1519ea68057881b",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:00:44Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "199255f7be97f5822ac830c04f7f0fac569a769772199d8dc2bd8d17d1ff65b9",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:00:44Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "19fce379f6fd04d605dabdff44e1071eac709912ed38af1353002fd6ec88cdc0",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:01Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "1aa6ea0c9cc0191b390a1ab768cc36fd03e9fdd2f5f0744d0de1b4bbf42df7c8",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:01Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "1b66205df0b4a6a51427ab54155cb873ef955ec2b510dfd0783a636cbeedac70",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:18Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "1d0293477e0b1221f731c8e7484e26ed6adefd48fed9ecc69995cdb90c006c73",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:18Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "1eb2763ddea1862e0a885034b18d9143e40f3bef6eefc90ace358af62aac46f6",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:36Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "1fa40db4da7fa9731e126a1e0a085609bd592250eefad47277850fa99fdf62da",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:36Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "20088a0381d9e314bccc6acc507e37cecc58e5aa18dbba7278df42971aebbbfd",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:53Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "2b26e66dfc8466a9d615900968288ac920130dcdd628edf1270080349b2ecaa8",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:01:53Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "2b293c5a28eafa0e083fe82bec0c0514f0860bab5694a6eb6f26c1e1d25644ad",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:47Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "2cc3f059f3627a7d287b4f605865b5555b4958dfc8c8a5982d569e6746445009",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:02:10Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "2e5d078e984c6927d88d3422877e34b095384b7a1b22e3549efabbb9032d1d6c",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:02:10Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "31aff043288ac8386ed7f977f940c60473e77d44c2cb2e881f4959a68a9ccd84",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:02:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "351cd60a8598c292671252d51f108699883974413be41f07aa4d91981803c3f9",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:02:27Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "357d46bd24973f65be88e1c6d8bea0b1abb9a07f612678a7ba6bfd15cc2fb352",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:02:44Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "375ae7fa67dd0f591cd247b96d9f8e8432209cfabb189f1432ab83e55749af4f",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:02:44Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "3840644a9211e0bed719c8b915fe67c594596f5e9fe9e971a8e01570c118cdc2",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:01Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "3e474805a5f8ca5187470a5d6c8527cd13cab9bd429e6c70dd856fb0ea7eaee5",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:01Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "4055017ce85f229cdfe1c50467849458e4f1d56ac1827e0290aef280019b6866",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:18Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "4331ccae1aa4c279c1a8d384b60e6787b2c011dd22559fc6a12efe393e6bf9c4",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:18Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "47b67f1cf80b95e8cae356ec5b78839cb7ed342eb1bbb9586c290410a18d51e7",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:47Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "47ef9bdf15e53a2ec01bbdc73f3c689a3ff6faee1b3764bbe8d7d20604a82c54",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:47Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "4a32836fbfdad9d5de918adaf09d1e18af4cb261aa6cce01f803360b3f22376f",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:35Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "4c65e2d8c1ca91f9e122215c96d7e076e9398736528f006adfae0f9dcefd8469",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:52Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "4da7c37cf6ba6a87f1a3d30b491eb9f2ed3ef5f4d1a02a6e41c50b849baca94e",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:35Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "50cabc36997a45d4dfb6c5a3511ef41cb2971aea59f2b76a4925e2d13e946be6",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:52Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "5891b43fbac82bf8d2d13310eb031d0374301738120178dad5f257570d2449ad",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:03:52Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "59eac71340f32a19ec426f129b0616f6bfc667bf47961d9c49324b3b8b89474a",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:52Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "634ddb5eb759e9c309acb82826d73c582af9ce36479544191cca32f2c49ad639",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:04:09Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "6378eabbd97645f21358424031d8a7f995af3b1d487a97da2660f1ed9bdc6ef2",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:04:09Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "66115ef26faca7f17d48bb2e14af77e6c2ec9b0a10430bac987fcc65d0007616",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:04:26Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "6d71fdf27e37af96f32ba429f89821791776814c53e53779d621493a6a0b302f",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:04:26Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "70450154208a720d7119f552975436f349e94bb5118857cac1b15375405f4902",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:04:43Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "71cfee90a83d3f434e0e97864b673b4f888d46876da060919fc430b1b481b358",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:04:43Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "72f58bab01b666f2fecebc8624c5022793d582428679edeff973b674deb1bb83",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:00Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "766881a751a050767090cf3d519e5aa6f6883d6e7bfb75a9bb80b183e0a0b8f7",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:00Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "78ddde861cfdac806fa3b2c11952a0e5577f6403357ba003391a0a51c6a1ead5",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:17Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "7bdf15859a3aba191a3b83e489dc3021f7a5dbe28a8008bdb643b77acb359353",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:17Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "7e68690f6f6d120f6147c9fdc677880a3990396c7c33748765f060be9ad59577",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:34Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "82376e0d5f60829da44f04d58920adfc4f7553619f1d5c21511ec4788d4f0dfa",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:34Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "89ff2704e0a431f44d804f8cb5f5d53c71d4378e8ec48a89005b2f07ed7b58fc",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:51Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "8ca845d64103adb21b89e45cf4969b7fd4cf53d392999be9d84822bac5fb36ba",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:05:51Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "93c9c5e928e0ab556cf59885c21f7f1fab7120a6625bad80944d6905a9541ca1",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:08Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "9573ff3f8782c0eabdfcfe4afb949347576c9a0b5b3b8824ff4d9a22781e8b82",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:08Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "95797b8f6f38f9dca73263c7d5be5f698ce69d52c4432c0a0fec2412cb6cd395",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:25Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "959fdf0c12761a5730f9b63b0d566a0aa93589859f733da0369077516ac0c5ab",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:25Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "9b81b28d80d593361c4afa255e74e8564eff8d0cdaec0d9800944d3a2f5b5570",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "9e86a1519ead2afe71b3379fbbe59c04fee0bd7d6ea973fcfa5f13768f5ed714",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "a3c9f80ba2c1bf8e58f3db9a91c1f5715ed5f2122ae225870d7b715163d45479",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:59Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "adultos.m3u",
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "a488298a915acf31efdc4b5ac1ebf1a1a199e993e1f09ccb4e565fe3b297d24c",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:06:59Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "a4fa18d554c996229d748bf963cb94552d1e3b1e2670cbdf088eb9f8808f0f89",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:07:16Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "ab5ec6d1a4de5c90415271421f49d65c1a8fd4278b870d2937ecc04ff2d40264",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:07:34Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "accd3cc9d90ef00f28518ee48d87943f8c176e3327c4ae6412343ec735d03269",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:07:34Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "b18eb1daa6ab43ec5097d4f3b50c5b36331e12c322ce559e68359f5ed32f6d98",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:57Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b20f7cc85c6811bf25a8feb8fce9e1c7a03b8dd1716e2a7fff9b0a45f46bafd3",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:07:34Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "b45591e0534e0794571eba9ce6bfb7d7f12da0d8e90e61b8c3aec6315808fe7a",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:14:57Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b46e20d1de0f3c154b33daeb44cda7725d7b6918ac0ab11ad7a054ca2f351bad",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:07:51Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "b78e9c08392e4f1a21d851ed89c8b7a75be80be47e242544bd3798b05dafb957",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:07:51Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "b87ab4ec6a4915a036a17de2a61e5f770a50a549843839b240dea70295267622",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:08Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "b8e5eb62364dde70c34e42d784d7304d847807b54233f2252847812bb6cb8bb2",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:08Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "b9208edd7e2a0914c95e63dd162ddc0b22849852256f6c9061abfe450c587606",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:25Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "b9a062fb3eaf9a2615c214bfad8327fe4f2f1eebad9d9aa71e72f644122f1936",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:25Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "c2471a579c895fd4226279236b2ce0fa1f694fb1713cf2f642fe86647b9c0e8e",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "c87519acfdceab47655a8431b7bbf613945172c8b685e03c18a2ec0bf2f5594c",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "ceb038fde902a27861285cd8cff93d1110d18cf538f457097c69fa8e4a6f1be4",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:59Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "d6bb42bf72ccf1037b4a57812c1c255fc077d300128fcc9fdb7a1d2a95fedc09",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:08:59Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "d9d37613d76ec68c1e72bf89b657fa1866ad8bc20b52d94fe5a87b0663b84ea8",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:09:16Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "df2f525f80bf66fb576b1ecd7c8e759116a8e7e18473ada004c8913eeb2bcefb",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:09:16Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "e0dd929fe05fe7356676697bc1c73bcdc1b9867735afad4e85bf73998335c6dd",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:09:33Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "e34b6b9910c2fda45775084b3a393f7a57aea48aef7e443ededab29a42ed531f",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:09:33Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "e41392337ab9428fad297801fa937ccc4574e469372510b093e0751a8161dba9",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:09:50Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "ee391a2479f20cbf44ff330f6c65f193b52f731908dd8e1d401925ab27059f77",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:09:50Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "efb75f5a65ffa231b48c92672b1bb9670553d57716315e84ac3b5a3a6f833f4a",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:10:07Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "f02987f20222ff6558d3b370b471cc9011ffa48deb892856e3924ae89cb81022",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:10:07Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "f2c15e8eae85c64a73b681dc077246f13a007c4a4a6ac9a81d8d72ce4b75fbca",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:10:24Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "f2da3c7b677b7eeb83f36e555cc6941b7eae70e3431c026f170abcd8c9da61aa",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:02Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "f691c1a7b88fb0f24dbc00937e7265bc6f94360c5c345335921b986b1f83c0de",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:10:24Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "fb2dbe1484686755d74cade45f0183fb4476769c1983dc36816f452459458479",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:10:41Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "fc0e17e7479f6397a86b07da99f94125b7c1317c07599c0a74ef517d22d42eb1",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:10:41Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "fc5fd7aebad63861ce831df7742ff089405181a58ff925f25118e5591871ff92",
+      "host": "45.185.11.126",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:10:58Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/CanaisBR03.m3u8"
+      ]
+    },
+    {
+      "url_sha256": "a1ae724ae6dd4ace7548b1d63f29b87511552ea9d6220e3a648db6942efd115d",
+      "host": "45.43.208.2",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:02Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "34874884b1083678aeba8de67a0ed93746aa18ac4f511c23c31c8e8bc586b6b4",
+      "host": "5.79.68.138",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:07Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "9a50230ad732d224997160b88723cfc8b5a6aecc555ce042fe710919292ffd5c",
+      "host": "5.79.68.138",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:07Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "6a45035274723bcc80818e641a01fe7c4f1ea83a0d4eb4798595e49612c6bfa7",
+      "host": "59f1cbe63db89.streamlock.net",
+      "status": "TLS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:07Z",
+      "detail": "erro TLS: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for '59f1cbe63d…",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "1f026de52bb57a927e6f6e3f365c9b0354db27f7d3e35a47b3179be173f5809f",
+      "host": "5ad482a77183d.streamlock.net",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:15:07Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "9da432d73e05356e5a39f498fe5318ad1def4bb58b22ffe70a7a653b28441664",
+      "host": "5cf4a2c2512a2.streamlock.net",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:12Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "729caeb70e84c9b1ca65db30a0327bddb62c285f2a2a400d0dacade3bb56f534",
+      "host": "607d2a1a47b1f.streamlock.net",
+      "status": "TLS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:12Z",
+      "detail": "erro TLS: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1085)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "b5d9d7ce6c0fcc3d017aa66caa5f08dfb035d288e1c5e3564a7a9109776ce9c7",
+      "host": "67149o.ha.azioncdn.net",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:12Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "140dc6285c68abd8c2583a4812d6d3cd72edb8bb52384218d1dcc4906e2b97ed",
+      "host": "89.44.231.115",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:13Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "c2132447af26eb5a1081c598b6168927c7728664fbeedd709f17cb27be544ff6",
+      "host": "89.44.231.115",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:14Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "9afcc0ae22a2d34d2bdd64bf23c74bf7862c6673a9d40cc28c93111b8b9395f9",
+      "host": "89.44.231.117",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:15Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "ed2b95a0bddd9c38946147bcbc445504ae9f52407a05b5f7bdade58f2b10bfc4",
+      "host": "89.44.231.117",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:15Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "40e09541f332eec18000e919798c8942b8cd2bb61ec63a61e579136ab871d758",
+      "host": "89.44.231.73",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:15Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "71329f86c580389d5245fe2dba60028e5460077bfba9c77c8af87e3eb82ce0b8",
+      "host": "89.44.231.73",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:16Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "bbf149aeaaea09856f0c312516114f480d7373f4725d12ed80aadfddd64bafbb",
+      "host": "95.211.149.215",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:16Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "8110b7ed258d7ee7496255229bcba3283ab7c972cfba7487fbfb71654a52b9ff",
+      "host": "a3.fabricahost.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:18Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "3bd0b001c1933b0c326736411cce998c892d88cea8ac2ed22127e7f65ac0f01a",
+      "host": "abr.mixtv.upx.net.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:18Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "0c8790f3e67671ccc3a4c186f49bbafa0322ec3bb32686249e216fd8289c67d4",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:19Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "2b414a37dc11424549ea352dd9d8eae44a7a6f20fb1a2a6f3f216a0fbd8f3b5e",
+      "host": "acaidopt.org",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:15:19Z",
+      "detail": "mídia ts válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "31a3a486e3e510a08c77ae7bcd70f599e288c486b5b3a453675082515100da5a",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:20Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "335a3b6e1f78b8b539ae5e2e3c6ad7645dd0dc5fb9a826be42b45523d4f8e424",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:20Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "33d5b38da972ea7f0cb644b687374bf39752a809b5a42f6e8d393281f09a3d15",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:21Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "34fa4de037231912bdadeb5de2b3a0e01fad45616c764301e4627d667e4a7732",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:21Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "39aab09fd330d6553ff398957b5d5b061ce0f6e4ea10e31d0cc5f346a8998225",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:22Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "3e767b847f97eef434fafd1258dd907f625a07ef20fa5173c50bf791795f5014",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:24Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "4717a1fc2fbb349b2ab39d839f608f3f0ff54697286644a0d36104649883f280",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:24Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "49e1c75a0919474faf606f47a2d361d20303348d307065d42cfe475daa817461",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:24Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "5af9ba031fc9a5104335484076c2dc5816324ff1ffb0263a77c868573992e46e",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:25Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "74954e561e37ff31a9a5ddaaed59163d99b5372c1102b612becc3a4b7aa9fc15",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:25Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "767cde84c575a78850f927d1f17cf4f9cdc669a1619c35c3c0da1ac17569541d",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:26Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "7b4872c1745aac43e8180a3a46113ad3e43a4e78f06992459a3358ac4aa09ebd",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:26Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "80d2c791840fa596077a2a0b13728c0a98835fef61330c4c63363b61cedca69b",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:27Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "b14794af7eedc7d99da0c8b203d76a355f6e9ea2c9b94cbc87d4d5f88b291290",
+      "host": "acaidopt.org",
+      "status": "HTTP_ERROR",
+      "http_status": 502,
+      "checked_at": "2026-12-27T03:15:27Z",
+      "detail": "HTTP 502: resposta fora de 2xx",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b869d554ba477cd837c0f5a1006397c09bcab83a044048c857f4726a2e069e60",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:28Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "c27e5fe741820689d30ad70f3eaa5a47fe91d1b0f54bd8d474abeaa88412d844",
+      "host": "acaidopt.org",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:28Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "c4c30d47d575483ab178c5839476a643abc1b4b13291e1e942387aa54d76ae7d",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:28Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "d4f38037493d75aeddef8360b2404da8ec573fa41619a44bd1613af00a7f2707",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:30Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista.txt"
+      ]
+    },
+    {
+      "url_sha256": "dc1cd3caa9a05d16585c0841c2097563fbbfcd90ce643180df74eabb387bcbfd",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:31Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "eceb23d055cbe98ef4ce1a8ce7a11e750b37b0edc0e45faf56c78c237610695d",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:31Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "f917ecabeee87652685f0efd55c0cdb3ceb310671022c0634b6da5f6db19d315",
+      "host": "acaidopt.org",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:32Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_001.txt"
+      ]
+    },
+    {
+      "url_sha256": "f9c36ae5a78fe6b6b752caac2832cbc679f77d546e9c45d55ca49876953bfe9b",
+      "host": "acaidopt.org",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:32Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "22ed146c65099320e043b66ebf95b2af7c675b3e3f99ac1ecc69d91605bccc99",
+      "host": "alanza.iptv2022.com",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:15:33Z",
+      "detail": "variante aninhada não testada",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "7605d47b4084ef0830492351c82bf49c43c8911952be49f180c5f48abbd44cfd",
+      "host": "alanza.iptv2022.com",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:15:34Z",
+      "detail": "master válida, mas variante inválida (HTTP 400)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "6f42e9fe51e1394c1b791bafe9ede0adb6f0784d48765abe95b0be920c5639c6",
+      "host": "aovivo.doozytv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:35Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "73801ec7b490866f71011e8f0278ca0ece8ccee15814df2005fa6d03731c0218",
+      "host": "api.new.livestream.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:35Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "92b495125105314dcefc980a5e50dd0211054c6127fdfa47acbc2e8ddc485e6d",
+      "host": "api.new.livestream.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:35Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "ca4e1a478149a86bb3929a45689429c2713f6adecde5fb797960ae9783e1f36d",
+      "host": "brsupertv.brsuper.com.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:35Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "84f8adcb0c5d61b08bbf6a5cd844dac326bf2ee9edfbb9773b6023a0712f9d74",
+      "host": "caikrondatacenter.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:36Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "306594682eecdb23d40a6ab617c4aa15cc5aa7c1e91858f49c3d585b71a077c2",
+      "host": "cancaonova-push-live.hls.adaptive.level3.net",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:37Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "c40543284953ce5aa862677574617c11f176c5095ac3f85c0e306c1cea43738b",
+      "host": "cancaonova-push-live.hls.adaptive.level3.net",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:37Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b1663a30b9952344fdd3c3d2b014415e79c8a77629366cc3895b49b653f55efd",
+      "host": "cdn-5.nxplay.com.br",
+      "status": "INVALID_MANIFEST",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:15:38Z",
+      "detail": "playlist sem cabeçalho #EXTM3U",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "556e377bd3301be52465505429a4170122a1f3cb6bddd06bcaed54ea0966a65c",
+      "host": "cdn-br-002938543.comets.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:38Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "f51230bf2e5c7207f9beec00ab2e21f56411aca7a6bcf7d3388dc4e517c35dcf",
+      "host": "cdn-rs1.satlabscloud.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:15:38Z",
+      "detail": "master válida, mas variante inválida (HTTP 200)",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "ba6359a0622f2374d7e8a2ef343089b72ceef4a0edd44f68c2590ed20ff35894",
+      "host": "cdn.mycloudstream.io",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:42Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "508d78fce03e15a8cd0fae27257eea84b205f924c00b5e8080b2b2b3fb7a3648",
+      "host": "cdnapi.kaltura.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:42Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "747f65c800ee541ddad85f3f297a5a51dc397d61c187404b80435b12ca996d49",
+      "host": "cnhls-lh.akamaihd.net",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:15:43Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "fe09812f6f2e6abe531d395a47b4f2efca01264766cec0207eacf2982261a375",
+      "host": "d6yfbj4xxtrod.cloudfront.net",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:44Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "1a1e28a700a1ab98879d970303e75dedb2b41aee43182df7571c66447f998654",
+      "host": "dbonline.tech-cdn.top",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:44Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_009.txt"
+      ]
+    },
+    {
+      "url_sha256": "4d15932cca419b8d4ce5909a66d93a0dea01fe2708d5a2879a9ea0ed2f91ad4d",
+      "host": "dbonline.tech-cdn.top",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:45Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_009.txt"
+      ]
+    },
+    {
+      "url_sha256": "4ece1db6f7c2f2dead0f1f772c9c68532383629cd51c7dc83758ab31653162ef",
+      "host": "dbonline.tech-cdn.top",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:45Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "lista_007.txt"
+      ]
+    },
+    {
+      "url_sha256": "6ee8bf43b78d32d0a1468689044cba606f11870810e6bc124582f368c348a3e9",
+      "host": "dbonline.tech-cdn.top",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:47Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "lista_007.txt"
+      ]
+    },
+    {
+      "url_sha256": "0dc3a103147df6ce7cdc6293bc57a1b2f63026e7b87bd2694ae02f012327ac86",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:52Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "130b9ba661053105fb7d1be4abdfde0be15d77a7855ff5d99a206d7a95692441",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:15:53Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "1dcf153c1069e089f1e3f39143afb6425a9cbb39cd6a8181746b35be38921d6f",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:53Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "1fe07662f3f9f9878db56ecf07a8b75d32919c7b8081f513145993d8d36fdfc1",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:53Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "415190b5e65353cb3afb17f2b3d55d917545899e6fb2bfc3b660f8aa3c4c6aef",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:53Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_002.txt"
+      ]
+    },
+    {
+      "url_sha256": "50adbc56c3c45ea5072a9975d60057adda4f27f55ff791424b24c95a3b14811b",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:53Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_004.txt"
+      ]
+    },
+    {
+      "url_sha256": "53e7ff71a6bcea498df28637611db942ee1b317bb9ba30cae3536945e949c9be",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:15:54Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "5730d45a1cd7dde271142cb4dd2ff3ea6b426b711f654a65988092376f7b9697",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:15:54Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "580243ade8a8465e5834b2d1b6da905e592e863839b94c7fb2e831ab0e9a85ae",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:55Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_003.txt"
+      ]
+    },
+    {
+      "url_sha256": "68e1eafc40652e3396e4dd26639001205af8e60cd403cea033b3bfb142326647",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:55Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_002.txt"
+      ]
+    },
+    {
+      "url_sha256": "7e0807fe9465191623166838fc8fe5e38759348233a6ef6e7dbc301389464c85",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:15:55Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "8615d8615ae963fc4445a0029de9d4bcd9d0b586e76f880ae4d5670c68e37a07",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:56Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "88b34865ed145d3acf0ff007f15b01371b5324e8475a2081f55a43a0e97d5d51",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:56Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_004.txt"
+      ]
+    },
+    {
+      "url_sha256": "8a725675eb614578d92722df8f96948b69b635866dcfbbb4fb8e5810af55a865",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:56Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "8d5d1672ddd3e7625b293e145012fbbf218c05ed7a2fc626b9725dadf43dbfbe",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:57Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_003.txt"
+      ]
+    },
+    {
+      "url_sha256": "8dd9ece6dd8df02a0efb0c85f2982ab24da09aa9e5baaaa1030f3b482e236e08",
+      "host": "dns.explouddev.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:15:57Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "942d57e3d40932586624e6093b1baa746c40bac1fb2a0fc2380805a4981becdf",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:58Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "9813701cd069975d225a4c3c79313b22d526f56e92dc6b4b728f8cc2ed0cce28",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:58Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "public/tv/lista_002.txt"
+      ]
+    },
+    {
+      "url_sha256": "a4b25e45058f501dfce67affbe17548be86b4b82e29bf241053832ddc506d4e6",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:58Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "afd75275bb77eec523a8e4cf66121eff04acea80e21d544d35de30f28467bbd4",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:58Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "b1a99fcdf2dbda5d31890e83bd0253cf187f8fdf0a6ddc2663c5b8b195cb9b75",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:58Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "public/tv/lista_002.txt"
+      ]
+    },
+    {
+      "url_sha256": "c36bce91dbd6750711e7d031e31a03867064124ed57e41c942408df2a482ba4d",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:58Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "ca8be0d70be3a87cb4124d9bbc3b78caf7dcb177c8336ae6594d768bb45f1a29",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:58Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "f3b26e4a6d7a2f617c883e9561cbc888b39e28988561315a27972432bd71ba34",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:59Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "public/tv/lista_005.txt"
+      ]
+    },
+    {
+      "url_sha256": "fe4d0c4736531226be9c78e84160929175459a560c364b15e65dc9633494f242",
+      "host": "dns.explouddev.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:59Z",
+      "detail": "erro de rede: [Errno 104] Connection reset by peer",
+      "source_files": [
+        "adultos.m3u"
+      ]
+    },
+    {
+      "url_sha256": "663fe31f038397870dfbaaca304ae5540629811d3403e7de3090e3808382a3d1",
+      "host": "edgenew.z1on.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:15:59Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "8c7bc6b074fb4ee83ecc5ae79a6ca5f03d86fef24f4830630f3a192727d30920",
+      "host": "eitvplay.appmembers.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:16:05Z",
+      "detail": "master válida, mas manifesto de mídia válido, mas segmento retornou HTTP 404 ou conteúdo inválido",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "62f22c10ca82bc38b86b19ec385b69124a5e92e858a2b7741525c4d519d44131",
+      "host": "euronews-euronews-portugues-1-br.samsung.wurl.tv",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:10Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "6899e5beeb33c3a9f093d5cff026299fbc704bc1c47af696a7ff0a38806072c1",
+      "host": "evce.mm.uol.com.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:10Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "94b6bc140405abcda662f8cbcb9d04b673cb3eea9926cedd72e06ef2b81dd9bf",
+      "host": "evp.mm.uol.com.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:10Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b5a758ed778c6d3a979a7ee54382bb8cbdad29a090f312a3f486086f8d555fa9",
+      "host": "evp.mm.uol.com.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:10Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "e8b1922a173a0643318ffdaac16d455a081e55602ba05fc6c5f2fdd2dfecbbe6",
+      "host": "evp.mm.uol.com.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:20Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "36f1d4d7e36b763c19cd1d1cbb6d0788697d408d350859c9091129a51e24ff69",
+      "host": "flash.softhost.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:16:30Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "545aed7803a9264269a3a1fbca69c9193586cd6661fd716c72f41bbf0cc0adcf",
+      "host": "flash.softhost.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:16:30Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "e96970aa28d6ac2c3a59f47a2c77c369355c215f03d92f7cf7be5b2d0b26990e",
+      "host": "flash1.crossdigital.com.br",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:30Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "f2904fed8a7142850eea25a9e9b4225475551257fc479e4bbfc2712efdfafa0f",
+      "host": "flash1.crossdigital.com.br",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:30Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "541399816197dd6c0e21ada76b620532ff88c248e786e69668fac742a34906d9",
+      "host": "gbbrlive2.sambatech.com.br",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:16:31Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "99e93a5592aa0fddec540696c9027efe0c69e67ae809e9b36f1a814264db6775",
+      "host": "gbbrlive2.sambatech.com.br",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:16:31Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "a12824100cda57a2f9fdccdc98e107a8b6c34178ccda1f76ed422c373147da4a",
+      "host": "gigalinks.sattvgo.com.br",
+      "status": "INVALID_MANIFEST",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:16:31Z",
+      "detail": "playlist sem cabeçalho #EXTM3U",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "1989b2ee2944a5c8ff45059d8bad344f8889df2fac792ed4009780f8d0b29cf4",
+      "host": "grupoa.satlabscloud.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:16:33Z",
+      "detail": "master válida, mas variante inválida (HTTP 200)",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "69143e1ffa11c8b10781e37af3848d91a87889c9063ad76ec36d5540c4e29c82",
+      "host": "grupoa.satlabscloud.com.br",
+      "status": "INVALID_MANIFEST",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:16:34Z",
+      "detail": "playlist sem cabeçalho #EXTM3U",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "6f434f18c2f986817a8192bd7dd4684d47438aa33e71ce7f7b4991c89a41baaa",
+      "host": "grupoa.satlabscloud.com.br",
+      "status": "INVALID_MANIFEST",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:16:34Z",
+      "detail": "playlist sem cabeçalho #EXTM3U",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "588d8c065586541e23fe1baa5054461c30d4d2359e59750075dce2a5bea9ccad",
+      "host": "gw01.7idi.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:52Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "343fecc0d1ce23be3bd5d152cfe4a2b398ee0c489c9afcd393d5e87102003485",
+      "host": "hls.redecanaisby.cv",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:52Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "5b0d89fede0a111681f3c659e6739ed511e8949d884a6da2e9c130c1c4e7949e",
+      "host": "hls.redecanaisby.cv",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:52Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "91a40533573c7b6738667e1b3f8a1e19a431b3d5db3be14d4049fe6f2a2bca73",
+      "host": "hqf6tcxuhk.singularcdn.net.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:16:53Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "9d026a73950da040c3d1afb500cad71814c58bb8e6bcdcd75321fbb6185823bc",
+      "host": "impd.crossdigital.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:55Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "acf85fa1333b766d783c2583768e13694efeba4f4cf2ad4b05373c8bd137bed3",
+      "host": "live.lixe.net",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:16:57Z",
+      "detail": "manifesto de mídia válido, mas segmento retornou HTTP 404 ou conteúdo inválido",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "fcce3fa1d9bbdd856f2c060d5a4f9e0010f8340b9d24f9678b5174f9f07cd85f",
+      "host": "live.lixe.net",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:16:58Z",
+      "detail": "manifesto de mídia válido, mas segmento retornou HTTP 404 ou conteúdo inválido",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "193f753f9f7b7f9691ab0304f0e946b8480f3b10355495171449d3495516ce31",
+      "host": "live.sba1.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:16:59Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "2aeb5ea6b41c4c6fca00f3b01c9a3e2c24df4016879736fd358ed6aa43caab08",
+      "host": "liveabr2.sambatech.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:16:59Z",
+      "detail": "master válida, mas variante falhou na rede: timeout",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "dd714eccdfac1fe4f3a92240f85316fa0be7a46ad98b56b07c4d6f4d01abe9bb",
+      "host": "liveabr2.sambatech.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:17:04Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "2d9823260a999cde87586c9ae77700a704dcb212c13ce3a4232d4b4163d0052f",
+      "host": "manifest.googlevideo.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:17:04Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "50ffb81fcc5f8aff282f2f74265357a1c02b2a900e9a6653919558fb0bd49e44",
+      "host": "manifest.googlevideo.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:17:04Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "b1819c01d29bb28e7effdaa858a5919ece4092b1d58d2a576c8ead6d476dbf08",
+      "host": "manifest.googlevideo.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:17:05Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "bfaa9c7a1136470e3293cb1b24a43dbfb884939cc41b6123cbd60f141f94fcc7",
+      "host": "manifest.googlevideo.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:17:05Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "dd8c0445147aa06108bf15ca2098ad9a87f269ab53fc2904da8fd156c3c31ce1",
+      "host": "manifest.googlevideo.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:17:05Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "f15d5e1fdd511ab8b4d85fedbdf40a632d39c2416b0e1e255b31f502f6915073",
+      "host": "media.igospel.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:05Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "5a70dba94d9f39b2b5888082432ddc1cd9b84c537ac3eecdb451b28bc27131d4",
+      "host": "mediacp.ciclanohost.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:05Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "029a820bcf2e7ab77f2b665d43d26e552cd80311dda264a6ab77686b6e911c22",
+      "host": "midia.faap.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:06Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b60f0665a3752950beecbcb9336b28cb685856b143fc06daefc7d6a4e4bc3070",
+      "host": "midia.faap.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:06Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "6d5bb2b55ce105d145846472da3b99f8bd619853148bea9022075e3fdc8dd314",
+      "host": "net11.sattvgo.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:17:07Z",
+      "detail": "master válida, mas variante inválida (HTTP 200)",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "7519237a0a71abe633a09d31aa37e98ebe7f3067adacb6239c3bbce5c1ac90ac",
+      "host": "net11.sattvgo.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:17:07Z",
+      "detail": "master válida, mas variante inválida (HTTP 200)",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "f1e9988ead0b74669d56fc812338a74e52d032c82303fb7ec45c305c9d39de89",
+      "host": "net11.sattvgo.com.br",
+      "status": "INVALID_MANIFEST",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:17:07Z",
+      "detail": "playlist sem cabeçalho #EXTM3U",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "50244f3e519f4fdd1682dd74f34fe3237f874bce1b56fee3500a1cf7930c945e",
+      "host": "offthesun.net",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:07Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "a1e45448033caec2c84c148491c8c6558c345ce971c92fb9255b0e6c355bbc36",
+      "host": "offthesun.net",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:07Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "5433ca54bb17e62b053f5cb7321ef16a1e9c3947204eb357674821fe01e2212c",
+      "host": "otte.live.fly.ww.aiv-cdn.net",
+      "status": "INVALID_CONTENT",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:17:07Z",
+      "detail": "conteúdo textual/HTML/JSON em vez de mídia",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "8d65fdb88386afa7d5abd5967b2a8e6c0b60458089d6ca4a9c7f125b47e0a228",
+      "host": "otte.live.fly.ww.aiv-cdn.net",
+      "status": "INVALID_CONTENT",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:17:07Z",
+      "detail": "conteúdo textual/HTML/JSON em vez de mídia",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "ec38e9b56372c72ee6dcc528d07f2fe07ac7dcc7f0a9f31100a01c2f4d00e2bd",
+      "host": "otte.live.fly.ww.aiv-cdn.net",
+      "status": "INVALID_CONTENT",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:17:08Z",
+      "detail": "conteúdo textual/HTML/JSON em vez de mídia",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "f73ec29b861bfc9bb03eae0f521b0a7d65e8c82cc93d518e3a423d973e2f92d7",
+      "host": "otte.live.fly.ww.aiv-cdn.net",
+      "status": "INVALID_CONTENT",
+      "http_status": 206,
+      "checked_at": "2026-12-27T03:17:08Z",
+      "detail": "conteúdo textual/HTML/JSON em vez de mídia",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "395611d76097ae7d86349a3a0435e6a7a702b8e8d95b8a78a2dda8eb345ee7e8",
+      "host": "painel.tvdigitalhd.org",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:09Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "117065ec16245903f30259553b8dee910558bad075cc758159f4b34532155b7e",
+      "host": "painelvj.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:17:09Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "147513c65467503718e4d9fbfad501f67823992e52f80945b438a975232092ec",
+      "host": "painelvj.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:17:10Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "5bc39dadd2ddc8b3050aa6e870814f071189476f3cd3e33ed854af93eb5b1a70",
+      "host": "player.srvaudio.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:17:11Z",
+      "detail": "mídia aac válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "fb58175b81f725467255e3899996ef08d3139501b0a033e5582efd2e602cf9a8",
+      "host": "player.srvaudio.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:17:13Z",
+      "detail": "mídia aac válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "b10c7cb77e4d09583c5e560f12897a667cb00851ab12fa51c1ba4276ed8da83a",
+      "host": "plenus6000.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:13Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "19c4fdafc75163af12eda22b1dfd78f7d32a27bfd1f5027106bfd216e9325994",
+      "host": "raw.githubusercontent.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:33Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/listam3u.txt",
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "248b94af89c27fae359a99af0fcc816cfa663f45daaa4911856fa1de7ebb0731",
+      "host": "raw.githubusercontent.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:48Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/listam3u.txt",
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "2929c430e546ad78742c0a4666a0a47c681268e755426294c19f23661e59df7c",
+      "host": "raw.githubusercontent.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:17:51Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "4740e0064d376932b85abd30e1604ca6d1af4b5916b8cef92490ff8e09f94ede",
+      "host": "raw.githubusercontent.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:18:15Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/listam3u.txt",
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "54181ff2c6388e16b039ab9bb39f13228dce662838158a13fe847637770341cb",
+      "host": "raw.githubusercontent.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:18:27Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "62bda1421b1b54c6da8d1000af0b19e9ede8ac1645148e91fc30f7eb16735664",
+      "host": "raw.githubusercontent.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:18:41Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "public/tv/listam3u.txt",
+        "public/tv/sobdemanda"
+      ]
+    },
+    {
+      "url_sha256": "2db6d4ec5d18090a8387605da4a4e0f1a0fd9a8524b617caf9d8265cb82d2cb2",
+      "host": "rbmn-live.akamaized.net",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:20:59Z",
+      "detail": "master válida, mas variante inválida (HTTP 404)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "3da59501c09d4a3cf5e764d658cd38a21476fa5ad1b71dbccd2075af2ad0a9c8",
+      "host": "rtmp.cdn.upx.net.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:00Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "8cd08aac4f376fbf53db7f8b8cf0702091a003398bc15176d13d87b48546e446",
+      "host": "rtmp.cdn.upx.net.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:00Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b04c6d6edbaea3d11d6119f34e92e85a0386d91bdcbf8b4db018d20c5a80b09c",
+      "host": "rtmp.cdn.upx.net.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:00Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "132c4aca8ce29b7c21bbfebe18c65676f5fc4ac897da5b34daa2f4e400ecffae",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:00Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "47ad2961802541cbd47be3a12af942341146a2c2b91dd9e43984b0777d7c4d6f",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:00Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "5d759f91e290b94222a396d7dd2a733d6fbde40c3aa799c84a60702cc46ff5ce",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:01Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "6b5a836f42dcd067936ceb311ea7ec3e4079b3c5eee7d4438f8ab6898cde2034",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:01Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "7084be5b6ed3d7bbddc026f7aa80ebe9e7c3286abae216309ad833c9168f8402",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:01Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "772a9ca96220a64f6fc21a819b1297b07d89b2269c240f735f3aeda6301e8485",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:01Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "7d59b6ae49dcd1cb48799f6c12842e622b5157ea364f83b93180903872e2a103",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:01Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "8c4bc2a090f4730c1f14e4c80279336042a035f9bde776a23aa6055d4a90c36f",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:02Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "a211bcd7fc6dd89e8728c730b79614b5257f5292f34520844dae5addb7b6c97d",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:02Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "afe4ac54aa4dc5b7cc4c32a2e93eb44c7bbe4aab09e8742059c103df4435f63a",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:02Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "c233eb0e3432a082818a4e34723e31eba1747c0923256319ecdf1c8683c86c1c",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:02Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "dfaab6c483803dcfd29cce9a7de5a437745277cac97b68014f4c13770bb1b4ff",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:02Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "e76940b433ea4fb00ad2ecbce93c0cad87809040932ac99aefd8ef68a9a611bd",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:02Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "f2a0653961d00d2223fce4b59ad7ecf8b52e13bb257122d604e57638670dc66d",
+      "host": "service-stitcher.clusters.pluto.tv",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:02Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "73894df46a8ee6472fe5229db3e6ddf281eeefabcd008ce99e78427f41a9627c",
+      "host": "slrp.sambavideos.sambatech.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:03Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "9f38124af08c91930db2346040778361ba86efd34ba745b1b99440650661b286",
+      "host": "slrp.sambavideos.sambatech.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:03Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "3c8cbc57ac64c130d461a37ef797f3816b4ec37e9b36ade83d938c33f4433395",
+      "host": "srv-vvtv.sisdera.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:03Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "e81cc2b6b15362f0a1718f5ba7662821c7ff416407763d65c110eaaad68eb3cc",
+      "host": "srv-vvtv.sisdera.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:03Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "1283a6cf04242070806ce6591417eecb445064d8c4bf99531e682efb33a55ae8",
+      "host": "srv3.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:03Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "184ff027204530fcd5fb441d1b59f410d83c5af5bd79ce257c16358a799f7b6f",
+      "host": "srv3.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:08Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "182a9103042891fa0d4b6599625323d6a0e8e503489b0d4ad4250c0dd8d6f2e6",
+      "host": "srv4.zcast.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:08Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "163387d77ff17bc45771c99ba133eb0ff8552d1a218181564a58e986e729f0a4",
+      "host": "srv6.zcast.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:08Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "76f7b6f683e957d471f695e9e12d762c605480a349023dd2a361b2120d3d5d47",
+      "host": "srv6.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:09Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "a7e480a9883b9cb7dd742484a948bf07ded471e2c31c5df48c2f85b75d664776",
+      "host": "srv6.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:09Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "c9dc8f88f89ed857b3f46c439da921bd6335b1a2102cfc0d85b91e41a9be2d0a",
+      "host": "srv6.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:13Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "d5395d3ea762a7748314d66b70065a3b603edb80815e14489981143809da1b72",
+      "host": "srv6.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:14Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "116eb7b96301af1b43b31cf1926b9c075e30eeb1d5919637aad4bbee67fc2de8",
+      "host": "srv9.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:14Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "8fe911a83a285e5b9289d13da11f50a74333c4d80af22b1b77d49728ac283415",
+      "host": "srv9.zoeweb.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:19Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "577732651deb7bd6c52f4f45a5e9d5cd73f989708335342e6bef7bebd838f233",
+      "host": "ssl1.transmissaodigital.com",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:19Z",
+      "detail": "mídia mp3 válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "dbd3036b2e24349d586716023c474483d1df32a3f3ae2162da7e6b7c91f81151",
+      "host": "ssl1.transmissaodigital.com",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:24Z",
+      "detail": "mídia mp3 válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "4c2c40bd058aff715976672b935709f8f51dc95848b903af5c7e9599df67f633",
+      "host": "stm2.matutos.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:24Z",
+      "detail": "mídia mp3 válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "c01be1143a08360ae5988cb8ec93b694ce952d18b402ab5ab506ad55e670341e",
+      "host": "stm20.srvaudio.com.br",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:25Z",
+      "detail": "mídia mp3 válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "87cb25320b2c9e4c0b410b21094c62d6d75e10fa1710a1bd01104af4b69ae0e7",
+      "host": "stm3.srvif.com",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:25Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "13a3aaaadecacf08a68a37d4ad26a56e65d9b8d70d9bc3fa804e24b18a3caf68",
+      "host": "stmv1.srvif.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:26Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "422d427228ab30487057b4d3f73a2cdbd658330becaf3be36f42229c10d19ff0",
+      "host": "stmv1.srvif.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:27Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/Infantilm3u.txt",
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "b638417dfc186a3e99ef06831e2fe909497e6e2175aef21bfb39d6ffec27f0f7",
+      "host": "stmv1.srvif.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:27Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "d0466b592bd00282dd7806036bf06b774654e555967a59e586346b8eaa877c31",
+      "host": "stmv1.srvif.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:28Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "2526c44e5afe894ed3e13304e1bb05be2d261081dc75f6931619c326ffde8536",
+      "host": "stmv1.srvstm.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:28Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "50a3e1bd8635444157d7a703c5a0d539027de64fe60db54e811b243d455d536c",
+      "host": "stmv1.transmissaodigital.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:28Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "f5ea84718fcb84456130276d76ed1426985983ca512da80046388e013c86e195",
+      "host": "stmv1.transmissaodigital.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:29Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "12cfd581a1dadc3d049a718b77de362a02ae2c8430aaa596fa7c645a1b54a30b",
+      "host": "stmv2.euroti.com.br",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:30Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "1e9c4d636a1c8f0577ea3cde26da520ba4a44484b62827fbc634177fb7bb5b15",
+      "host": "stmv2.painelvideocast.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:30Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "d729047d54067b38cdc6bfeabdc212c28501070a01b3afb6de18c7bca11b1076",
+      "host": "stmv2.samcast.com.br",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:30Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "adfe7b37041c0725265e390583a01de9a6c8a7b7a3b9a7ca54d54ea1014e1241",
+      "host": "stmv6.voxtvhd.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:31Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "e613395af20857a4b077f95ef3e6e4b44d0efe40d09e563bbc7d662137ed357e",
+      "host": "stmv8.samcast.com.br",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:31Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "406a848662821258a10d455b774a90fc0c92461a6eefd76381ab9962c62e4e25",
+      "host": "str02.kfmidia.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:31Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "3f10bc220118c57913843d37510e230a75b594e22198538f5a3586b7048a986b",
+      "host": "stream.ads.ottera.tv",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:21:31Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "0f5761013b286f1d9baae65d25864f11c4e6c5c545254b44f76a5c737a7afdc8",
+      "host": "stream.amsolution.net.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:35Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "61891e533a21efebc71e5b07e8ce2da910fdfa37044a379e73d87edc8efc227b",
+      "host": "stream.ichibantv.com",
+      "status": "TLS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:36Z",
+      "detail": "erro TLS: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'stream.ich…",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "d72d5499dfe280a341735e99d24ba7134b11d0664a79e09a80b30698a9481652",
+      "host": "stream.live.novotempo.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:36Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "5a896248b4dc80692b6701e5554e4559f2f78d670914ef9f9f90558b39172c26",
+      "host": "stream.novotempo.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:36Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "2d3668c9b93022f593868fa3ad6ed2870d86f1f39fd4ffe6c913380aed111e0a",
+      "host": "stream.zeno.fm",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:36Z",
+      "detail": "mídia mp3 válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "7b63f93b8441c05f50a92c93368d932c2d68d3972aa41d354eb13943ce24abb6",
+      "host": "stream.zeno.fm",
+      "status": "PARTIALLY_WORKING",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:37Z",
+      "detail": "mídia aac válida, mas servidor ignorou Range (HTTP 200)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "7a3c9104fd9106ed6bdaeac0a3c55db0f9511862337b04537123032f1c66eaca",
+      "host": "stream2.ba.gov.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:38Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "2a7655e0167d576e6cf34168015a76a09ba516c2e2b5a2b29001a5fe679b5ecf",
+      "host": "streaming.cloudecast.com",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:41Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "1c317cfd3f5eb4f4499dc31c3cc16e9e9f5ab9bcee0ccf8d3a85491fcf57434e",
+      "host": "streaming59.sitehosting.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:41Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "eb13695fb5e8477f957158efb0b9c974140cb7965328af117522cab834266fd0",
+      "host": "streamingbr.com.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:42Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "d66544c8cafad84294f0b01cdb8d030ffb26b61ae48b46ef5020e9e9a5be4c28",
+      "host": "streamserver.streamingdevideo.com.br",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:42Z",
+      "detail": "erro de rede: [Errno 111] Connection refused",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "5c4013fc372b96ed6017666a49f90c50468cd6b0808f59e7fa7c2b8cc0978149",
+      "host": "t0-videos.cinefy.gg",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:42Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "a3c8d7401e0a2839730f29eec4fe1327afe10b744f031a3bcb481b945b28023b",
+      "host": "tv.paraibahost.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:42Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "eba5a933fcc1083077b5ac51df66b772d5ed5b2a3475730601d52c0023bbb53b",
+      "host": "tv01.hstbr.net",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:42Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "23ff214766040588e4d36998c9897980f01a26f4394213970e1f4ff6c5c2e71f",
+      "host": "tvevangelizar.brasilstream.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:48Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "fa8373e7f41f68d3453a38676b3c24ba0e2c716f7baa9a80db16a8d48fb07c93",
+      "host": "tvseculo21-lh.akamaihd.net",
+      "status": "HTTP_ERROR",
+      "http_status": 400,
+      "checked_at": "2026-12-27T03:21:48Z",
+      "detail": "HTTP 400: resposta fora de 2xx",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "b8ad22cbfdf6ee20124a21a212833127927db6bd89f62a84caf8f38b9d8b768e",
+      "host": "tvvitoria2.viacast.tv",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:48Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "c3415d1a270c020e79f3651731110ee172e13b03a906820443badba60737c096",
+      "host": "v.pool.us.wse-1.srvstream.com",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:52Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "9ffdb355f6e706defc8e93685533e9e445dfb996fc2ac72443ac109763dfee5a",
+      "host": "v1.fabricahost.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:52Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "0cc710049ef8d373493a261592929802527134e00a7e59d435ced48258438514",
+      "host": "video01.kshost.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:52Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "7169edb4f39b3eb13eac295abbdd034416d2d1c7b6b923fe681a834aae0a745f",
+      "host": "video01.kshost.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:52Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "80440a6244d91718150b7d29f6a4d61337e4eb5574fc5dde830b26193a5b988f",
+      "host": "video01.kshost.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:53Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "2910462f77e4a0d355049e04e12ffccfcdbe22672dab5467d5a0602651ff5d04",
+      "host": "video01.logicahost.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:53Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "d9b52eae18b4e3feb1b1d2861558520c887508737bafb8a2cfd3014e5414d5ec",
+      "host": "video01.logicahost.com.br",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:21:53Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "3157078e965b0d847b67519cccc03662d1e7a651810735ef35e9a70f10b03e03",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:53Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "432636eec9e0e670c4cd4b4c50852bb8163b5b4b8510351e542a0654fd5fb8cc",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:53Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "94452714d236d602ec36a85ce6b3705276e987dd77594c67fd23e2f6dffb6e4c",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "98932e0a1ba276eac06b872d8e34139ca234318b6822cc9dfb843b654158b404",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "cf86d99d9337ce69f0c0155e49f349c872fb2bff8c5dac9a03dc85f788662e89",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "d87c1b3cfa6692bfc69dd70f7f908d813b5d211e2491fc802dced1d090925ac0",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "eb506bb6ce104a7430ba608fc26e6413743c83b602fdbb712a9cdc63df42f43f",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "f85466d43f3c61791b0d4992e1310442772809d96ba9a97a7e8e94aabe44a8bd",
+      "host": "video01.soultv.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "648b2b9023394076843c81b05f0a46a3afedf9e230b37427d34b217556543506",
+      "host": "video01.viaflux.com",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "7de10dc5e154dc05dc2939ae40c34aa73c05352be466d1ac1728ddbb7195287a",
+      "host": "video03.logicahost.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:21:54Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "public/tv/Infantilm3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "dfe6fc95aa95ff1c8dbe01f5d42c5150936b1eb27862ff2d1782ac62ccf52f8e",
+      "host": "video41.mais.uol.com.br",
+      "status": "INVALID_CONTENT",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:59Z",
+      "detail": "conteúdo textual/HTML/JSON em vez de mídia",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "e16673ad9cc3f687fba4e3dab4a2db5b1afb6002e31fdc3af10933d60a554a17",
+      "host": "video49.mais.uol.com.br",
+      "status": "INVALID_CONTENT",
+      "http_status": 200,
+      "checked_at": "2026-12-27T03:21:59Z",
+      "detail": "conteúdo textual/HTML/JSON em vez de mídia",
+      "source_files": [
+        "catalogo.txt"
+      ]
+    },
+    {
+      "url_sha256": "cdd96afe16998802ebda1fe22781b4dd0cd92a427298e67983667b6838ac772c",
+      "host": "wowza2.netpoint.com.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:02Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "6a439d71b36b3b5f10ed5a29ac30ce32bda9246ba5c94175869d23bdee6d6e22",
+      "host": "wpc.17585.edgecastcdn.net",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:03Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "9ad5a3017e2e8f225b2784d1cdcf6a9c8fe619510f06f29b73a0118b20e499dd",
+      "host": "wse.stmip.in",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:04Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "05efc194fa8b90310808c32c3fb4bbbb3f49df052c6850b3909b189cc928b5f0",
+      "host": "wse6.player.tv.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:05Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "fb93a670feced2e41f434a7f6d615637c5caa6d4e2c47a414032265abca2c02f",
+      "host": "wse8.player.tv.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:05Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "84ae8c228b902cdd00279d380575366f80b275a969230e9dcf130bde79c0c0a5",
+      "host": "www.dailymotion.com",
+      "status": "AUTH_ERROR",
+      "http_status": 403,
+      "checked_at": "2026-12-27T03:22:06Z",
+      "detail": "HTTP 403: credenciais existentes rejeitadas ou acesso negado (sem repetição)",
+      "source_files": [
+        "public/tv/lista2m3u",
+        "public/tv/listam3u.txt"
+      ]
+    },
+    {
+      "url_sha256": "762930a872349838771ee19cbd025ac034f5815473f4b04d20aa37d60efd9f17",
+      "host": "www.tvmpf.mpf.mp.br",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:07Z",
+      "detail": "timeout de conexão/leitura",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "996f5e7cc5e34e47f49a73949a839c9db7964b7688817110e02a45a33830dd62",
+      "host": "wz-brasil1.comets.com.br",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:08Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "0266ebbde452a34ccc5b3bd6cd780594c7dfcc2531582ec3ce722dde07f48f42",
+      "host": "wz3.dnip.com.br",
+      "status": "HTTP_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:08Z",
+      "detail": "erro de rede: Remote end closed connection without response",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "d723101b01b16d6721d4c8e04e5fa1d4c655b6d573509a685facf8acdd457bda",
+      "host": "wz6.dnip.com.br",
+      "status": "NOT_FOUND",
+      "http_status": 404,
+      "checked_at": "2026-12-27T03:22:08Z",
+      "detail": "HTTP 404: recurso não encontrado",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    },
+    {
+      "url_sha256": "fd77d448197054ae1f9014956fbd0778ede7cdbe22dc6203c8d5337a5fd9804a",
+      "host": "zip.net",
+      "status": "DNS_ERROR",
+      "http_status": null,
+      "checked_at": "2026-12-27T03:22:09Z",
+      "detail": "falha de resolução DNS",
+      "source_files": [
+        "scripts/offline/offline.txt"
+      ]
+    }
+  ],
+  "summary": {
+    "parseErrors": 2,
+    "validationErrors": 381
+  }
+}

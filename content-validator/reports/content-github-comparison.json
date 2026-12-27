@@ -1,0 +1,341 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T03:24:49Z",
+  "remoteCommit": "32e91394cd9362734eaa9e3ddb0fa97f4652c4e6",
+  "remoteCommitSource": "ls-remote",
+  "remoteRepository": "luanasilava3445-ux/tv-vp-catalog",
+  "remoteBranch": "main",
+  "summary": {
+    "already_published": 2,
+    "new_lists": 16,
+    "changed_lists": 0,
+    "existing_channels": 98,
+    "published_channel_urls": 98,
+    "published_channel_urls_matched_locally": 98,
+    "matched_published_records": 105,
+    "new_records": 733993,
+    "new_entries_by_type": {
+      "channel": 4086,
+      "episode": 651323,
+      "movie": 76433,
+      "radio": 225,
+      "series": 379,
+      "unknown": 1547
+    },
+    "total_local_records": 734098,
+    "sources_working": 443,
+    "sources_partially_working": 20,
+    "sources_unavailable": 361,
+    "sources_auth_error": 27,
+    "duplicate_records_within_lists": 12407,
+    "unknown_type_records": 1547,
+    "missing_title_records": 2,
+    "records_needing_review": 13968
+  },
+  "preservedPublishedChannels": {
+    "count": 98,
+    "matched_locally": 98,
+    "unchanged": true
+  },
+  "lists": [
+    {
+      "sourceFile": "adultos.m3u",
+      "category": "adultos",
+      "format": "m3u",
+      "localSha256": "411e79463b43680acf33d0e83310560a70772916c08c8b2a897ebd8b4abebbea",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 1797,
+      "publishedChannelMatches": 1,
+      "newRecordsNotPublished": 1796,
+      "typeCounts": {
+        "channel": 361,
+        "episode": 111,
+        "movie": 1324,
+        "unknown": 1
+      }
+    },
+    {
+      "sourceFile": "catalogo.txt",
+      "category": "catalogo",
+      "format": "txt-kv",
+      "localSha256": "74c5bdbb05b5d9275b711fdc114f4792e05f9f570c205cf199af9850076178ff",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 1079,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 1079,
+      "typeCounts": {
+        "channel": 918,
+        "series": 161
+      }
+    },
+    {
+      "sourceFile": "lista_007.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "98203499df94436d7b94f1ecaae398e138d149674e2370a69fc98064f4a272e4",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 95631,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 95631,
+      "typeCounts": {
+        "episode": 95631
+      }
+    },
+    {
+      "sourceFile": "public/tv/CanaisBR03.m3u8",
+      "category": "canais",
+      "format": "m3u",
+      "localSha256": "7e046004b8e3d42d13eda5a897cfaa772bef58ca1483f83ee060ff806d06fa1f",
+      "remotePath": "raw/original/canais/CanaisBR03.m3u8",
+      "remoteSha256": "7e046004b8e3d42d13eda5a897cfaa772bef58ca1483f83ee060ff806d06fa1f",
+      "comparison": "already_published_unchanged",
+      "records": 76,
+      "publishedChannelMatches": 76,
+      "newRecordsNotPublished": 0,
+      "typeCounts": {
+        "channel": 76
+      }
+    },
+    {
+      "sourceFile": "public/tv/Infantilm3u.txt",
+      "category": "infantil",
+      "format": "m3u",
+      "localSha256": "3cbc89c50b4ca609af4480a441c051939f95143201d02da668a0ffd84d0c426a",
+      "remotePath": "raw/original/infantil/Infantilm3u.txt",
+      "remoteSha256": "3cbc89c50b4ca609af4480a441c051939f95143201d02da668a0ffd84d0c426a",
+      "comparison": "already_published_unchanged",
+      "records": 22,
+      "publishedChannelMatches": 22,
+      "newRecordsNotPublished": 0,
+      "typeCounts": {
+        "channel": 22
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "c8cc8e8c13821e262ca0ce3bf0494670f26c66f20ab46b05deb2a982dd0fadf9",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 14,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 14,
+      "typeCounts": {
+        "channel": 9,
+        "episode": 5
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista2m3u",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "f76cbf5b50f748923a2b2a1ccf4cb98d7a80f01a41ecfca09fee1943fd6a8754",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 105,
+      "publishedChannelMatches": 3,
+      "newRecordsNotPublished": 102,
+      "typeCounts": {
+        "channel": 74,
+        "radio": 12,
+        "series": 19
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_001.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "411e1be7570fb0d944f5bb2888d3b10f139afadeb19cf643b17bc7a4618107c4",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 78178,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 78178,
+      "typeCounts": {
+        "episode": 78146,
+        "movie": 6,
+        "radio": 26
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_002.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "2a74f601828585032242579b6a086b97cf3a5c9072b039b223de92d23b3d74f5",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 90437,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 90437,
+      "typeCounts": {
+        "episode": 90437
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_003.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "1ce9fe631a0130871769143ceec4a8fa5f46ec315565b6fe004fe6927739c64f",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 88126,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 88126,
+      "typeCounts": {
+        "episode": 88126
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_004.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "26a37bf81edae940d797431cdf196cd0fae07e7e1510eac921e6b082991c6422",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 50203,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 50203,
+      "typeCounts": {
+        "episode": 50194,
+        "radio": 9
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_005.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "4f2e9835f3f47c75393073c2fc7826538f80c826f56f50682fe35906d8977998",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 82816,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 82816,
+      "typeCounts": {
+        "channel": 2529,
+        "episode": 58009,
+        "movie": 22094,
+        "radio": 4,
+        "series": 178,
+        "unknown": 2
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_006.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "26a015511aa34223f024033bec2e8c8697e184697aebef9d28f3808bfba010bf",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 94181,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 94181,
+      "typeCounts": {
+        "episode": 63978,
+        "movie": 30200,
+        "radio": 3
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_008.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "8f186bb1dfce6728cd3e518ed34da24e6ae0f5fc8988ddc42316acbce5b4f6cc",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 93197,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 93197,
+      "typeCounts": {
+        "episode": 93187,
+        "radio": 9,
+        "series": 1
+      }
+    },
+    {
+      "sourceFile": "public/tv/lista_009.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "6c6366cfa6826f7c2777557730c154705b3071bbcd9364283f3a5c3ad969c83a",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 33345,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 33345,
+      "typeCounts": {
+        "episode": 33344,
+        "series": 1
+      }
+    },
+    {
+      "sourceFile": "public/tv/listam3u.txt",
+      "category": "lista",
+      "format": "m3u",
+      "localSha256": "33f1959598c58c245d79a6bb0c758e93fa9dd9b55d623391579e6d1bcbe1f654",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 410,
+      "publishedChannelMatches": 3,
+      "newRecordsNotPublished": 407,
+      "typeCounts": {
+        "channel": 75,
+        "movie": 1,
+        "radio": 12,
+        "series": 19,
+        "unknown": 303
+      }
+    },
+    {
+      "sourceFile": "public/tv/sobdemanda",
+      "category": "sobdemanda",
+      "format": "m3u",
+      "localSha256": "3ba2a2f6b299d185e3bd7050c8a61db3bc273eef27d17e7b7ee4701652167550",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 286,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 286,
+      "typeCounts": {
+        "channel": 5,
+        "unknown": 281
+      }
+    },
+    {
+      "sourceFile": "scripts/offline/offline.txt",
+      "category": "offline",
+      "format": "m3u",
+      "localSha256": "0f633ba85f43dfcc723adc9c49fb65786f677aa98f3ca817caa85de2472c05c2",
+      "remotePath": null,
+      "remoteSha256": null,
+      "comparison": "new_not_published",
+      "records": 24195,
+      "publishedChannelMatches": 0,
+      "newRecordsNotPublished": 24195,
+      "typeCounts": {
+        "channel": 122,
+        "episode": 155,
+        "movie": 22808,
+        "radio": 150,
+        "unknown": 960
+      }
+    }
+  ]
+}
