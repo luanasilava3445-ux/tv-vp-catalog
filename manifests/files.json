@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T02:13:21Z",
+  "catalogVersion": "1.0.0",
+  "algorithm": "sha256",
+  "scope": "Todos os arquivos versionados, exceto manifests/files.json e manifests/checksums.json",
+  "fileCount": 22,
+  "totalBytes": 238236,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 230,
+      "sha256": "f9621ed18e7301d004af3e03cdb7745b0616b964c997ac24d60162fd495fabbc"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1459,
+      "sha256": "10bef02604ff1a2f1e37a0955bca8c73e8f6b595721be4a6be4bc1f5c03a83fd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7287,
+      "sha256": "fc1dd95ccf9c3d37efd4994e2381a615609cbbd7922bf26f945e6f18b9b6d8f6"
+    },
+    {
+      "path": "catalog/README.md",
+      "bytes": 442,
+      "sha256": "dff2333ba8ab65e5593ae857e0753a483bb6a5bf42fbd3b0b1289b2f2770e0a0"
+    },
+    {
+      "path": "catalog/channels/channels.json",
+      "bytes": 60934,
+      "sha256": "760e05bbb364dc7cbc4acf37a357bc040e4b2dae5e6e926fc47e2ed4d417a9c9"
+    },
+    {
+      "path": "indexes/catalog-index.json",
+      "bytes": 1116,
+      "sha256": "c8053c697e516f317b6ac12603c8f23d57607ab378867bbf83389b68bf91c5b8"
+    },
+    {
+      "path": "indexes/channels-index.json",
+      "bytes": 60312,
+      "sha256": "412e07f7bb760636f683f1ce3dde96f4ccbf65012150c3891135d244d87ee0c3"
+    },
+    {
+      "path": "indexes/movies-index.json",
+      "bytes": 414,
+      "sha256": "6acc32469bb56982e66507388f0fb93e04f5a4790b670d3a883fa36e4b6b39dc"
+    },
+    {
+      "path": "indexes/series-index.json",
+      "bytes": 414,
+      "sha256": "9ab1cdf1146a022439f106038cbdae82d06a5f5fb3341a4ea100e1074d9e04f9"
+    },
+    {
+      "path": "manifests/statistics.json",
+      "bytes": 1154,
+      "sha256": "1c63923fa5666c23646dac187fb5449a9ca75000452b4c7ad371eecb7ca09e5b"
+    },
+    {
+      "path": "manifests/version.json",
+      "bytes": 1563,
+      "sha256": "e3f5269459ad8db14a73f6d15e0752f2064aa3d285282b2e6d8cfd5a39b66edf"
+    },
+    {
+      "path": "raw/manifests/raw-files.json",
+      "bytes": 1163,
+      "sha256": "724a50f27ff2653f81c5ae730866175a45e35127300ec580955ebce37ed6b89e"
+    },
+    {
+      "path": "raw/original/README.md",
+      "bytes": 614,
+      "sha256": "1bac1640fbb2741ffe21810b73db3bc7b4d9d6e76f8331f51761d420fc790c57"
+    },
+    {
+      "path": "raw/original/canais/CanaisBR03.m3u8",
+      "bytes": 7842,
+      "sha256": "7e046004b8e3d42d13eda5a897cfaa772bef58ca1483f83ee060ff806d06fa1f"
+    },
+    {
+      "path": "raw/original/infantil/Infantilm3u.txt",
+      "bytes": 8643,
+      "sha256": "3cbc89c50b4ca609af4480a441c051939f95143201d02da668a0ffd84d0c426a"
+    },
+    {
+      "path": "reports/inventory.json",
+      "bytes": 37834,
+      "sha256": "de0a7bee0673ea2779a9cfce804a126c1c66ba3819a3496f726cc008103928e5"
+    },
+    {
+      "path": "reports/lista_001-analysis.md",
+      "bytes": 4149,
+      "sha256": "4c4d22461cf6891c8fd145b94036cc3a3e8aa5f05a744cd8881cca2133a7ced4"
+    },
+    {
+      "path": "reports/migration-report.md",
+      "bytes": 13876,
+      "sha256": "61661c8bec7b53db744d3a6666534f71100e5d67338e6363bd4ee126949fa212"
+    },
+    {
+      "path": "reports/validation.json",
+      "bytes": 2501,
+      "sha256": "5a1b0b8d885989f5a72e263e0db59f3ebf220e4152656a3fdc53e5b634bb5b30"
+    },
+    {
+      "path": "schemas/catalog.schema.json",
+      "bytes": 3330,
+      "sha256": "d17fc8eada7233124ae2f1e7d3c7139a1b16c41d0ce30f49c97e37eaa2b33872"
+    },
+    {
+      "path": "schemas/manifest.schema.json",
+      "bytes": 1998,
+      "sha256": "eacfcef6f0da6459ad1210e1442f13f614ea083e4fe6193f3e234a22bab1e49b"
+    },
+    {
+      "path": "scripts/verify_repo.py",
+      "bytes": 20961,
+      "sha256": "6d9e5319cf7804d6627b6d9d53006431b2f77fa19446b1e6be0802a04a5b1a49"
+    }
+  ]
+}

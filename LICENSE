@@ -1,0 +1,25 @@
+MIT License (para documentação, manifestos, esquemas e scripts próprios)
+
+Copyright (c) 2026 luanasilava3445-ux
+
+A permissão é concedida, gratuitamente, a qualquer pessoa que obtenha uma cópia
+deste software e dos arquivos de documentação associados (os "Arquivos Próprios"),
+para lidar com eles sem restrição, incluindo, sem limitação, os direitos de usar,
+copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender cópias
+dos Arquivos Próprios, sujeito às seguintes condições:
+
+O aviso de copyright acima e este aviso de permissão devem ser incluídos em todas
+as cópias ou partes substanciais dos Arquivos Próprios.
+
+OS ARQUIVOS PRÓPRIOS SÃO FORNECIDOS "NO ESTADO EM QUE SE ENCONTRAM", SEM GARANTIA
+DE QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, MAS NÃO SE LIMITANDO A,
+GARANTIAS DE COMERCIABILIDADE, ADEQUAÇÃO A UM FIM ESPECÍFICO E NÃO VIOLAÇÃO.
+EM NENHUM CASO OS AUTORES OU TITULARES DOS DIREITOS AUTORAIS SERÃO RESPONSÁVEIS
+POR QUALQUER RECLAMAÇÃO, DANO OU OUTRA RESPONSABILIDADE DECORRENTE DE, OU
+RELACIONADA COM OS ARQUIVOS PRÓPRIOS OU COM O USO DE OUTROS ARQUIVOS.
+
+Nota sobre conteúdo de terceiros:
+Esta licença aplica-se apenas aos manifestos, esquemas, documentação e scripts
+originais deste repositório. Os arquivos em `raw/original/` e os dados neles
+contidos mantêm suas licenças, termos e direitos originais; nenhuma licença
+adicional é concedida sobre conteúdo de terceiros.

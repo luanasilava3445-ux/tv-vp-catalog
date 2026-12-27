@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T02:09:28Z",
+  "catalogVersion": "1.0.0",
+  "status": "partial",
+  "availableCategories": [
+    "channels"
+  ],
+  "unavailableCategories": [
+    "movies",
+    "series",
+    "episodes",
+    "radio"
+  ],
+  "counts": {
+    "channels": 98,
+    "movies": 0,
+    "series": 0,
+    "episodes": 0,
+    "radio": 0
+  },
+  "indexes": {
+    "channels": {
+      "path": "indexes/channels-index.json",
+      "status": "available",
+      "count": 98
+    },
+    "movies": {
+      "path": "indexes/movies-index.json",
+      "status": "unavailable",
+      "count": 0
+    },
+    "series": {
+      "path": "indexes/series-index.json",
+      "status": "unavailable",
+      "count": 0
+    }
+  },
+  "catalogs": {
+    "channels": "catalog/channels/channels.json"
+  },
+  "rawSources": {
+    "approved": 2,
+    "blockedSensitive": 16
+  },
+  "notes": "Somente listas aprovadas na auditoria de segurança foram publicadas. Índices de filmes, séries, episódios e rádio estão indisponíveis porque as listas locais que os continham foram bloqueadas por credenciais/tokens em URLs."
+}

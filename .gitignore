@@ -1,0 +1,23 @@
+# Dependências e caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Ambiente e segredos
+.env
+.env.*
+*.pem
+*.key
+
+# Builds e temporários
+dist/
+build/
+.output/
+.wrangler/
+.vinxi/
+.tanstack/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T02:09:28Z",
+  "category": "movies",
+  "status": "unavailable",
+  "count": 0,
+  "items": [],
+  "reason": "Nenhuma lista desta categoria foi aprovada na auditoria de segurança. As fontes locais correspondentes foram bloqueadas por conterem credenciais ou tokens em URLs e permanecem preservadas apenas no projeto TV-VP. Consulte reports/inventory.json."
+}

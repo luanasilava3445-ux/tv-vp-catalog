@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luanasilava3445-ux/tv-vp-catalog/schemas/manifest.schema.json",
+  "title": "TV-VP Catalog Manifest",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "name",
+    "description",
+    "catalogVersion",
+    "repository",
+    "paths",
+    "integrity"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "catalogVersion": {
+      "type": "string"
+    },
+    "branch": {
+      "type": "string"
+    },
+    "repository": {
+      "type": "object",
+      "required": [
+        "owner",
+        "name",
+        "url",
+        "visibility",
+        "independentOfMainApp"
+      ],
+      "properties": {
+        "owner": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "visibility": {
+          "type": "string",
+          "enum": [
+            "private",
+            "public"
+          ]
+        },
+        "independentOfMainApp": {
+          "type": "boolean"
+        }
+      }
+    },
+    "paths": {
+      "type": "object",
+      "required": [
+        "catalogIndex",
+        "channelsIndex",
+        "moviesIndex",
+        "seriesIndex",
+        "filesManifest",
+        "checksums",
+        "statistics"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "required": [
+        "algorithm",
+        "checksumsFile"
+      ],
+      "properties": {
+        "algorithm": {
+          "type": "string",
+          "const": "sha256"
+        },
+        "checksumsFile": {
+          "type": "string"
+        }
+      }
+    },
+    "counts": {
+      "type": "object"
+    }
+  }
+}

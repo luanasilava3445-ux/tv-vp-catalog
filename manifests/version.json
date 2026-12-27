@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T02:13:21Z",
+  "name": "tv-vp-catalog",
+  "description": "Catálogos, listas e índices independentes do TV-VP",
+  "catalogVersion": "1.0.0",
+  "branch": "main",
+  "repository": {
+    "owner": "luanasilava3445-ux",
+    "name": "tv-vp-catalog",
+    "url": "https://github.com/luanasilava3445-ux/tv-vp-catalog",
+    "visibility": "private",
+    "independentOfMainApp": true
+  },
+  "paths": {
+    "catalogIndex": "indexes/catalog-index.json",
+    "channelsIndex": "indexes/channels-index.json",
+    "moviesIndex": "indexes/movies-index.json",
+    "seriesIndex": "indexes/series-index.json",
+    "channelsCatalog": "catalog/channels/channels.json",
+    "rawFilesManifest": "raw/manifests/raw-files.json",
+    "filesManifest": "manifests/files.json",
+    "statistics": "manifests/statistics.json",
+    "checksums": "manifests/checksums.json",
+    "inventory": "reports/inventory.json",
+    "validation": "reports/validation.json",
+    "migrationReport": "reports/migration-report.md"
+  },
+  "counts": {
+    "channels": 98,
+    "movies": 0,
+    "series": 0,
+    "episodes": 0,
+    "radio": 0,
+    "rawFiles": 2,
+    "blockedSources": 16
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "checksumsFile": "manifests/checksums.json",
+    "checksumsScope": "Todos os arquivos versionados, exceto manifests/checksums.json",
+    "filesManifest": "manifests/files.json",
+    "filesManifestScope": "Todos os arquivos versionados, exceto manifests/files.json e manifests/checksums.json"
+  },
+  "status": "partial"
+}

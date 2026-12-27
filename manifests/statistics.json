@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27T02:13:21Z",
+  "catalogVersion": "1.0.0",
+  "sourceProject": "tv-vp",
+  "sourceHeadAtAudit": "0a69056",
+  "rawSources": {
+    "catalogCandidatesFound": 18,
+    "approved": 2,
+    "blockedSensitive": 16,
+    "otherArtifactsExcluded": 6,
+    "approvedBytes": 16485,
+    "blockedBytes": 213415127,
+    "approvedByCategory": {
+      "canais": 1,
+      "infantil": 1
+    },
+    "blockedByCategory": {
+      "adultos": 1,
+      "canais": 4,
+      "miscellaneous": 1,
+      "series": 10
+    }
+  },
+  "catalog": {
+    "status": "partial",
+    "availableCategories": [
+      "channels"
+    ],
+    "unavailableCategories": [
+      "movies",
+      "series",
+      "episodes",
+      "radio"
+    ],
+    "counts": {
+      "channels": 98,
+      "movies": 0,
+      "series": 0,
+      "episodes": 0,
+      "radio": 0
+    },
+    "channelsByCollection": {
+      "canais": 76,
+      "infantil": 22
+    },
+    "playbackFormats": {
+      "hls": 98
+    }
+  },
+  "integrity": {
+    "rawCopiesVerified": 2,
+    "rawCopiesByteIdentical": true,
+    "catalogRecords": 98,
+    "duplicateIds": 0,
+    "duplicateUrls": 0
+  }
+}

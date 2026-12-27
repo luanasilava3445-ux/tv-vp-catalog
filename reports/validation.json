@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedAt": "2026-12-27T02:13:21Z",
+  "catalogVersion": "1.0.0",
+  "allPassed": true,
+  "summary": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "raw_copies_byte_identical",
+      "passed": true,
+      "detail": "2 cópias conferem byte a byte com os originais; SHA-256 antes/depois registrado"
+    },
+    {
+      "name": "raw_manifest_coverage",
+      "passed": true,
+      "detail": "raw/original contém somente as 2 listas aprovadas"
+    },
+    {
+      "name": "json_syntax",
+      "passed": true,
+      "detail": "todos os JSONs fazem parse"
+    },
+    {
+      "name": "catalog_index_consistency",
+      "passed": true,
+      "detail": "98 canais (76 canais + 22 infantil) consistentes entre catálogo, índice e catalog-index"
+    },
+    {
+      "name": "unique_ids_and_urls",
+      "passed": true,
+      "detail": "98 IDs e 98 URLs únicos"
+    },
+    {
+      "name": "unavailable_categories_explicit",
+      "passed": true,
+      "detail": "filmes, séries, episódios e rádio permanecem explicitamente unavailable (sem dados inventados)"
+    },
+    {
+      "name": "inventory_and_blocks_consistent",
+      "passed": true,
+      "detail": "2 aprovados e 16 bloqueados coerentes; nenhum bloqueado copiado; inventário sem valores de URL"
+    },
+    {
+      "name": "published_urls_no_credentials",
+      "passed": true,
+      "detail": "7 arquivos publicados sem hosts/tokens/credenciais sensíveis nas URLs"
+    },
+    {
+      "name": "no_secret_or_generated_files",
+      "passed": true,
+      "detail": "nenhum .env, chave privada, node_modules, build ou .git copiado"
+    },
+    {
+      "name": "no_empty_files",
+      "passed": true,
+      "detail": "nenhum arquivo vazio"
+    },
+    {
+      "name": "github_size_limits",
+      "passed": true,
+      "detail": "maior arquivo=60934 bytes; total=221695 bytes; sem necessidade de Git LFS"
+    },
+    {
+      "name": "schemas_present",
+      "passed": true,
+      "detail": "catalog.schema.json e manifest.schema.json válidos"
+    }
+  ],
+  "notes": [
+    "Validação executada localmente antes do commit; os manifestos de arquivos/checksums são gerados após este relatório e incluem seu hash.",
+    "A verificação remota pós-push é registrada no relatório de entrega da sessão e pode ser reproduzida com scripts/verify_repo.py.",
+    "Nenhuma URL ou credencial de arquivo bloqueado é reproduzida neste relatório; apenas indicadores agregados."
+  ]
+}

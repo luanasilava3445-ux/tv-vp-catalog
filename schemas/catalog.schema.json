@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luanasilava3445-ux/tv-vp-catalog/schemas/catalog.schema.json",
+  "title": "TV-VP Catalog Index/Catalog",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "category",
+    "status",
+    "count",
+    "items"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "channels",
+        "movies",
+        "series",
+        "episodes",
+        "radio"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "available",
+        "unavailable",
+        "partial"
+      ]
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reason": {
+      "type": "string"
+    },
+    "catalogPath": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "year",
+        "season",
+        "episode",
+        "genre",
+        "source",
+        "source_file",
+        "original_path",
+        "playback"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "channel",
+            "movie",
+            "series",
+            "episode"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "season": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "episode": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "genre": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source": {
+          "type": "string"
+        },
+        "source_file": {
+          "type": "string"
+        },
+        "original_path": {
+          "type": "string"
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "group": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "collection": {
+          "type": "string",
+          "enum": [
+            "canais",
+            "infantil"
+          ]
+        },
+        "logo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_radio": {
+          "type": "boolean"
+        },
+        "playback": {
+          "type": "object",
+          "required": [
+            "url",
+            "format"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https?://"
+            },
+            "format": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
