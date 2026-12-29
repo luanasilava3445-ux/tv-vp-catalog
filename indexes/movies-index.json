@@ -1,9 +1,37 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T02:09:28Z",
+  "generatedAt": "2026-12-29T18:00:00Z",
   "category": "movies",
-  "status": "unavailable",
-  "count": 0,
-  "items": [],
-  "reason": "Nenhuma lista desta categoria foi aprovada na auditoria de segurança. As fontes locais correspondentes foram bloqueadas por conterem credenciais ou tokens em URLs e permanecem preservadas apenas no projeto TV-VP. Consulte reports/inventory.json."
+  "status": "available",
+  "count": 1,
+  "reason": "1 filme disponível com URL pública",
+  "items": [
+    {
+      "id": "movie:branca-de-neve-1937",
+      "type": "movie",
+      "title": "Branca de neve e sete anoes (1937)",
+      "year": 1937,
+      "season": null,
+      "episode": null,
+      "genre": [
+        "Clássico",
+        "Animação"
+      ],
+      "source": "internet-archive",
+      "source_file": "public_tv_listam3u.txt",
+      "original_path": "public/tv/listam3u.txt",
+      "category": "filmes",
+      "group": "Filmes",
+      "collection": "canais",
+      "logo": null,
+      "is_radio": false,
+      "playback": {
+        "url": "https://ia803102.us.archive.org/18/items/brancadeneveeosseteanoes1937dublado_201912/Branca%20de%20Neve%20e%20os%20Sete%20An%C3%B5es%20%281937%29%20Dublado.mp4",
+        "format": "mp4"
+      }
+    }
+  ],
+  "catalogs": {
+    "movies": "catalog/movies/movies.json"
+  }
 }

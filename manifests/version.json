@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T03:42:31Z",
+  "generatedAt": "2026-12-29T21:35:05Z",
   "name": "tv-vp-catalog",
   "description": "Catálogos, listas e índices independentes do TV-VP",
   "catalogVersion": "1.1.0",
@@ -18,18 +18,14 @@
     "moviesIndex": "indexes/movies-index.json",
     "seriesIndex": "indexes/series-index.json",
     "channelsCatalog": "catalog/channels/channels.json",
-    "rawFilesManifest": "raw/manifests/raw-files.json",
     "filesManifest": "manifests/files.json",
     "statistics": "manifests/statistics.json",
-    "checksums": "manifests/checksums.json",
-    "inventory": "reports/inventory.json",
-    "validation": "reports/validation.json",
-    "migrationReport": "reports/migration-report.md"
+    "checksums": "manifests/checksums.json"
   },
   "counts": {
     "channels": 98,
-    "movies": 0,
-    "series": 0,
+    "movies": 1,
+    "series": 61,
     "episodes": 0,
     "radio": 0,
     "rawFiles": 2,
